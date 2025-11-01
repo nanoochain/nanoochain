@@ -1,0 +1,636 @@
+
+
+
+
+
+2025-11-01T08:11:24Z Bitcoin Core version v29.99.0-900bb53905aa-dirty (release build)
+2025-11-01T08:11:24Z Using the 'x86_shani(1way,2way)' SHA256 implementation
+2025-11-01T08:11:24Z Using RdSeed as an additional entropy source
+2025-11-01T08:11:24Z Using RdRand as an additional entropy source
+2025-11-01T08:11:24Z Default data directory /root/.bitcoin
+2025-11-01T08:11:24Z Using data directory /root/nanoochain/nanoochain/data/regtest
+2025-11-01T08:11:24Z Config file: /root/nanoochain/nanoochain/data/bitcoin.conf (not found, skipping)
+2025-11-01T08:11:24Z Command-line arg: daemon=""
+2025-11-01T08:11:24Z Command-line arg: datadir="/root/nanoochain/nanoochain/data"
+2025-11-01T08:11:24Z Command-line arg: regtest=""
+2025-11-01T08:11:24Z Using at most 125 automatic connections (1048576 file descriptors available)
+2025-11-01T08:11:24Z scheduler thread start
+2025-11-01T08:11:24Z Binding RPC on address ::1 port 18443
+2025-11-01T08:11:24Z Binding RPC on address 127.0.0.1 port 18443
+2025-11-01T08:11:24Z Generated RPC authentication cookie /root/nanoochain/nanoochain/data/regtest/.cookie
+2025-11-01T08:11:24Z Permissions used for cookie: rw-------
+2025-11-01T08:11:24Z Using random cookie authentication.
+2025-11-01T08:11:24Z Starting HTTP server with 16 worker threads
+2025-11-01T08:11:24Z Using wallet directory /root/nanoochain/nanoochain/data/regtest/wallets
+2025-11-01T08:11:24Z init message: Verifying wallet(s)…
+2025-11-01T08:11:24Z Using /16 prefix for IP bucketing
+2025-11-01T08:11:24Z init message: Loading P2P addresses…
+2025-11-01T08:11:24Z Creating peers.dat because the file was not found ("/root/nanoochain/nanoochain/data/regtest/peers.dat")
+2025-11-01T08:11:24Z init message: Loading banlist…
+2025-11-01T08:11:24Z Recreating the banlist database
+2025-11-01T08:11:24Z SetNetworkActive: true
+2025-11-01T08:11:24Z /root/nanoochain/nanoochain/data/regtest/fee_estimates.dat is not found. Continue anyway.
+2025-11-01T08:11:24Z Cache configuration:
+2025-11-01T08:11:24Z * Using 2.0 MiB for block index database
+2025-11-01T08:11:24Z * Using 8.0 MiB for chain state database
+2025-11-01T08:11:24Z * Using 440.0 MiB for in-memory UTXO set (plus up to 286.1 MiB of unused mempool space)
+2025-11-01T08:11:24Z Script verification uses 5 additional threads
+2025-11-01T08:11:24Z Using obfuscation key for blocksdir *.dat files (/root/nanoochain/nanoochain/data/regtest/blocks): '76a5a4fed54a8fb2'
+2025-11-01T08:11:24Z Opening LevelDB in /root/nanoochain/nanoochain/data/regtest/blocks/index
+2025-11-01T08:11:24Z Opened LevelDB successfully
+2025-11-01T08:11:24Z Using obfuscation key for /root/nanoochain/nanoochain/data/regtest/blocks/index: 0000000000000000
+2025-11-01T08:11:24Z Using 16 MiB out of 16 MiB requested for signature cache, able to store 524288 elements
+2025-11-01T08:11:24Z Using 16 MiB out of 16 MiB requested for script execution cache, able to store 524288 elements
+2025-11-01T08:11:24Z init message: Loading block index…
+2025-11-01T08:11:24Z Validating signatures for all blocks.
+2025-11-01T08:11:24Z Setting nMinimumChainWork=0000000000000000000000000000000000000000000000000000000000000000
+2025-11-01T08:11:24Z LoadBlockIndexDB: last block file = 0
+2025-11-01T08:11:24Z LoadBlockIndexDB: last block file info: CBlockFileInfo(blocks=0, size=0, heights=0...0, time=1970-01-01...1970-01-01)
+2025-11-01T08:11:24Z Checking all blk files are present...
+2025-11-01T08:11:24Z Initializing chainstate Chainstate [ibd] @ height -1 (null)
+2025-11-01T08:11:24Z Opening LevelDB in /root/nanoochain/nanoochain/data/regtest/chainstate
+2025-11-01T08:11:24Z Opened LevelDB successfully
+2025-11-01T08:11:24Z Wrote new obfuscation key for /root/nanoochain/nanoochain/data/regtest/chainstate: 1d884fdf8dafcf28
+2025-11-01T08:11:24Z Using obfuscation key for /root/nanoochain/nanoochain/data/regtest/chainstate: 1d884fdf8dafcf28
+2025-11-01T08:11:24Z init message: Verifying blocks…
+2025-11-01T08:11:24Z Block index and chainstate loaded
+2025-11-01T08:11:24Z Setting NODE_NETWORK on non-prune mode
+2025-11-01T08:11:24Z initload thread start
+2025-11-01T08:11:24Z UpdateTip: new best=65c70d87a98abb6bb8abcd633a05e8d496838a33a5a002e2413267bbc1f0fb83 height=0 version=0x00000001 log2_work=1.000000 tx=1 date='2011-02-02T23:16:42Z' progress=0.000002 cache=0.3MiB(0txo)
+2025-11-01T08:11:24Z block tree size = 1
+2025-11-01T08:11:24Z nBestHeight = 0
+2025-11-01T08:11:24Z Failed to open mempool file. Continuing anyway.
+2025-11-01T08:11:24Z initload thread exit
+2025-11-01T08:11:24Z torcontrol thread start
+2025-11-01T08:11:24Z AddLocal(172.238.229.72:18444,1)
+2025-11-01T08:11:24Z Discover: 172.238.229.72
+2025-11-01T08:11:24Z AddLocal([2600:3c0b::2000:7eff:feb2:7041]:18444,1)
+2025-11-01T08:11:24Z Discover: 2600:3c0b::2000:7eff:feb2:7041
+2025-11-01T08:11:24Z Bound to 127.0.0.1:18445
+2025-11-01T08:11:24Z Bound to [::]:18444
+2025-11-01T08:11:24Z Bound to 0.0.0.0:18444
+2025-11-01T08:11:24Z 0 block-relay-only anchors will be tried for connections.
+2025-11-01T08:11:24Z init message: Starting network threads…
+2025-11-01T08:11:24Z net thread start
+2025-11-01T08:11:24Z dnsseed thread start
+2025-11-01T08:11:24Z Loading addresses from DNS seed dummySeed.invalid.
+2025-11-01T08:11:24Z addcon thread start
+2025-11-01T08:11:24Z init message: Done loading
+2025-11-01T08:11:24Z opencon thread start
+2025-11-01T08:11:24Z msghand thread start
+2025-11-01T08:11:24Z 0 addresses found from DNS seeds
+2025-11-01T08:11:24Z dnsseed thread exit
+2025-11-01T08:11:27Z tor: Thread interrupt
+2025-11-01T08:11:27Z torcontrol thread exit
+2025-11-01T08:11:27Z Shutdown: In progress...
+2025-11-01T08:11:27Z addcon thread exit
+2025-11-01T08:11:27Z opencon thread exit
+2025-11-01T08:11:27Z msghand thread exit
+2025-11-01T08:11:27Z net thread exit
+2025-11-01T08:11:27Z DumpAnchors: Flush 0 outbound block-relay-only peer addresses to anchors.dat started
+2025-11-01T08:11:27Z DumpAnchors: Flush 0 outbound block-relay-only peer addresses to anchors.dat completed (0.00s)
+2025-11-01T08:11:27Z scheduler thread exit
+2025-11-01T08:11:27Z Writing 0 mempool transactions to file...
+2025-11-01T08:11:27Z Writing 0 unbroadcast transactions to file.
+2025-11-01T08:11:27Z Dumped mempool: 0.000s to copy, 0.001s to dump, 27 bytes dumped to file
+2025-11-01T08:11:27Z Flushed fee estimates to fee_estimates.dat.
+2025-11-01T08:11:27Z Shutdown: done
+
+
+
+
+
+2025-11-01T08:13:03Z Bitcoin Core version v29.99.0-900bb53905aa-dirty (release build)
+2025-11-01T08:13:03Z Using the 'x86_shani(1way,2way)' SHA256 implementation
+2025-11-01T08:13:04Z Using RdSeed as an additional entropy source
+2025-11-01T08:13:04Z Using RdRand as an additional entropy source
+2025-11-01T08:13:04Z Default data directory /root/.bitcoin
+2025-11-01T08:13:04Z Using data directory /root/nanoochain/nanoochain/data/regtest
+2025-11-01T08:13:04Z Config file: /root/nanoochain/nanoochain/data/bitcoin.conf (not found, skipping)
+2025-11-01T08:13:04Z Command-line arg: daemon=""
+2025-11-01T08:13:04Z Command-line arg: datadir="/root/nanoochain/nanoochain/data"
+2025-11-01T08:13:04Z Command-line arg: regtest=""
+2025-11-01T08:13:04Z Using at most 125 automatic connections (1048576 file descriptors available)
+2025-11-01T08:13:04Z scheduler thread start
+2025-11-01T08:13:04Z Binding RPC on address ::1 port 18443
+2025-11-01T08:13:04Z Binding RPC on address 127.0.0.1 port 18443
+2025-11-01T08:13:04Z Generated RPC authentication cookie /root/nanoochain/nanoochain/data/regtest/.cookie
+2025-11-01T08:13:04Z Permissions used for cookie: rw-------
+2025-11-01T08:13:04Z Using random cookie authentication.
+2025-11-01T08:13:04Z Starting HTTP server with 16 worker threads
+2025-11-01T08:13:04Z Using wallet directory /root/nanoochain/nanoochain/data/regtest/wallets
+2025-11-01T08:13:04Z init message: Verifying wallet(s)…
+2025-11-01T08:13:04Z Using /16 prefix for IP bucketing
+2025-11-01T08:13:04Z init message: Loading P2P addresses…
+2025-11-01T08:13:04Z Loaded 0 addresses from peers.dat  0ms
+2025-11-01T08:13:04Z init message: Loading banlist…
+2025-11-01T08:13:04Z SetNetworkActive: true
+2025-11-01T08:13:04Z Cache configuration:
+2025-11-01T08:13:04Z * Using 2.0 MiB for block index database
+2025-11-01T08:13:04Z * Using 8.0 MiB for chain state database
+2025-11-01T08:13:04Z * Using 440.0 MiB for in-memory UTXO set (plus up to 286.1 MiB of unused mempool space)
+2025-11-01T08:13:04Z Script verification uses 5 additional threads
+2025-11-01T08:13:04Z Using obfuscation key for blocksdir *.dat files (/root/nanoochain/nanoochain/data/regtest/blocks): '76a5a4fed54a8fb2'
+2025-11-01T08:13:04Z Opening LevelDB in /root/nanoochain/nanoochain/data/regtest/blocks/index
+2025-11-01T08:13:04Z Opened LevelDB successfully
+2025-11-01T08:13:04Z Using obfuscation key for /root/nanoochain/nanoochain/data/regtest/blocks/index: 0000000000000000
+2025-11-01T08:13:04Z Using 16 MiB out of 16 MiB requested for signature cache, able to store 524288 elements
+2025-11-01T08:13:04Z Using 16 MiB out of 16 MiB requested for script execution cache, able to store 524288 elements
+2025-11-01T08:13:04Z init message: Loading block index…
+2025-11-01T08:13:04Z Validating signatures for all blocks.
+2025-11-01T08:13:04Z Setting nMinimumChainWork=0000000000000000000000000000000000000000000000000000000000000000
+2025-11-01T08:13:04Z LoadBlockIndexDB: last block file = 0
+2025-11-01T08:13:04Z LoadBlockIndexDB: last block file info: CBlockFileInfo(blocks=1, size=288, heights=0...0, time=2011-02-02...2011-02-02)
+2025-11-01T08:13:04Z Checking all blk files are present...
+2025-11-01T08:13:04Z Initializing chainstate Chainstate [ibd] @ height -1 (null)
+2025-11-01T08:13:04Z Opening LevelDB in /root/nanoochain/nanoochain/data/regtest/chainstate
+2025-11-01T08:13:04Z Opened LevelDB successfully
+2025-11-01T08:13:04Z Using obfuscation key for /root/nanoochain/nanoochain/data/regtest/chainstate: 1d884fdf8dafcf28
+2025-11-01T08:13:04Z Loaded best chain: hashBestChain=65c70d87a98abb6bb8abcd633a05e8d496838a33a5a002e2413267bbc1f0fb83 height=0 date=2011-02-02T23:16:42Z progress=0.000002
+2025-11-01T08:13:04Z init message: Verifying blocks…
+2025-11-01T08:13:04Z Block index and chainstate loaded
+2025-11-01T08:13:04Z Setting NODE_NETWORK on non-prune mode
+2025-11-01T08:13:04Z block tree size = 1
+2025-11-01T08:13:04Z nBestHeight = 0
+2025-11-01T08:13:04Z initload thread start
+2025-11-01T08:13:04Z Loading 0 mempool transactions from file...
+2025-11-01T08:13:04Z Imported mempool transactions from file: 0 succeeded, 0 failed, 0 expired, 0 already there, 0 waiting for initial broadcast
+2025-11-01T08:13:04Z initload thread exit
+2025-11-01T08:13:04Z torcontrol thread start
+2025-11-01T08:13:04Z AddLocal(172.238.229.72:18444,1)
+2025-11-01T08:13:04Z Discover: 172.238.229.72
+2025-11-01T08:13:04Z AddLocal([2600:3c0b::2000:7eff:feb2:7041]:18444,1)
+2025-11-01T08:13:04Z Discover: 2600:3c0b::2000:7eff:feb2:7041
+2025-11-01T08:13:04Z Bound to 127.0.0.1:18445
+2025-11-01T08:13:04Z Bound to [::]:18444
+2025-11-01T08:13:04Z Bound to 0.0.0.0:18444
+2025-11-01T08:13:04Z Loaded 0 addresses from "anchors.dat"
+2025-11-01T08:13:04Z 0 block-relay-only anchors will be tried for connections.
+2025-11-01T08:13:04Z init message: Starting network threads…
+2025-11-01T08:13:04Z net thread start
+2025-11-01T08:13:04Z dnsseed thread start
+2025-11-01T08:13:04Z Loading addresses from DNS seed dummySeed.invalid.
+2025-11-01T08:13:04Z addcon thread start
+2025-11-01T08:13:04Z init message: Done loading
+2025-11-01T08:13:04Z opencon thread start
+2025-11-01T08:13:04Z msghand thread start
+2025-11-01T08:13:04Z 0 addresses found from DNS seeds
+2025-11-01T08:13:04Z dnsseed thread exit
+2025-11-01T08:13:43Z Using SQLite Version 3.37.2
+2025-11-01T08:13:43Z Using wallet /root/nanoochain/nanoochain/data/regtest/wallets/nanoochain_wallet
+2025-11-01T08:13:43Z init message: Loading wallet…
+2025-11-01T08:13:43Z [nanoochain_wallet] Legacy Wallet Keys: 0 plaintext, 0 encrypted, 0 w/ metadata, 0 total.
+2025-11-01T08:13:43Z [nanoochain_wallet] Descriptors: 0, Descriptor Keys: 0 plaintext, 0 encrypted, 0 total.
+2025-11-01T08:13:43Z [nanoochain_wallet] Setting minversion to 169900
+2025-11-01T08:13:43Z [nanoochain_wallet] Setting spkMan to active: id = b26e5ccf94a450d308ab2babca1d2cd171c60745f02de23ad785bf0f85fb334c, type = legacy, internal = false
+2025-11-01T08:13:43Z [nanoochain_wallet] Setting spkMan to active: id = fbce75e3f6d0face2e59d4f9a8216b6a7804a36048c4bc0b31cb8f4de66a801b, type = p2sh-segwit, internal = false
+2025-11-01T08:13:43Z [nanoochain_wallet] Setting spkMan to active: id = 2787c2742b879cf9b4f4851041c69ac354ac1e89c67b7c8727ac209dfe0844ae, type = bech32, internal = false
+2025-11-01T08:13:43Z [nanoochain_wallet] Setting spkMan to active: id = 421632c39f20284ecc202f1815219361f30a5e7cdf43d382cf9d4e36c24f4e92, type = bech32m, internal = false
+2025-11-01T08:13:43Z [nanoochain_wallet] Setting spkMan to active: id = 3e8e52d7ec07c2756395d2d28cac73c880bd2eac0b6adb71cb2646f14cac6e63, type = legacy, internal = true
+2025-11-01T08:13:43Z [nanoochain_wallet] Setting spkMan to active: id = 5a9f8e846950754bf8298a9270c7762e8df2205c65be3b903262c1266fbfb5ce, type = p2sh-segwit, internal = true
+2025-11-01T08:13:43Z [nanoochain_wallet] Setting spkMan to active: id = c75c46447b420109bd830fb8b179d0d61099afc287d404a404a58b1207d84fd5, type = bech32, internal = true
+2025-11-01T08:13:43Z [nanoochain_wallet] Setting spkMan to active: id = 679d7f714ce8d2ea284766833c6568233f590e42eb8541323236025956d16125, type = bech32m, internal = true
+2025-11-01T08:13:43Z [nanoochain_wallet] Wallet completed loading in             454ms
+2025-11-01T08:13:43Z [nanoochain_wallet] setKeyPool.size() = 8000
+2025-11-01T08:13:43Z [nanoochain_wallet] mapWallet.size() = 0
+2025-11-01T08:13:43Z [nanoochain_wallet] m_address_book.size() = 0
+2025-11-01T08:13:49Z CreateNewBlock(): block weight: 884 txs: 0 fees: 0 sigops 400
+2025-11-01T08:13:49Z Leaving InitialBlockDownload (latching to false)
+2025-11-01T08:13:49Z UpdateTip: new best=265b32c00a3d5a74c9c7c1e6dae7e64596b2bb5cfd08b895db99250a9cdebc56 height=1 version=0x20000000 log2_work=2.000000 tx=2 date='2025-11-01T08:13:49Z' progress=1.000000 cache=0.3MiB(1txo)
+2025-11-01T08:13:49Z CreateNewBlock(): block weight: 884 txs: 0 fees: 0 sigops 400
+2025-11-01T08:13:49Z UpdateTip: new best=193c277d37d315eb819f25d15003a7317b472160e3a6dab7a1a91a7fb7745674 height=2 version=0x20000000 log2_work=2.584963 tx=3 date='2025-11-01T08:13:50Z' progress=1.000000 cache=0.3MiB(2txo)
+2025-11-01T08:13:49Z CreateNewBlock(): block weight: 884 txs: 0 fees: 0 sigops 400
+2025-11-01T08:13:49Z UpdateTip: new best=3555eda9e8e9910b4714610ae407c15deca48fa9f66f2ca2ae531f1df705ea0b height=3 version=0x20000000 log2_work=3.000000 tx=4 date='2025-11-01T08:13:50Z' progress=1.000000 cache=0.3MiB(3txo)
+2025-11-01T08:13:49Z CreateNewBlock(): block weight: 884 txs: 0 fees: 0 sigops 400
+2025-11-01T08:13:49Z UpdateTip: new best=0185df6b4c996d493644ae2eb168540e3d78677974b53db04e5422f927be9236 height=4 version=0x20000000 log2_work=3.321928 tx=5 date='2025-11-01T08:13:51Z' progress=1.000000 cache=0.3MiB(4txo)
+2025-11-01T08:13:49Z CreateNewBlock(): block weight: 884 txs: 0 fees: 0 sigops 400
+2025-11-01T08:13:49Z UpdateTip: new best=03f053e5195ef8fe99fec276ecb658cceb851ee56bb34e250fa08cbe8555d1b7 height=5 version=0x20000000 log2_work=3.584963 tx=6 date='2025-11-01T08:13:51Z' progress=1.000000 cache=0.3MiB(5txo)
+2025-11-01T08:13:49Z CreateNewBlock(): block weight: 884 txs: 0 fees: 0 sigops 400
+2025-11-01T08:13:49Z [nanoochain_wallet] AddToWallet 417101cf2c4bd298da2cd7c2c0c8334630e04aaf2f8990d97a67634d182144ce  new Confirmed (block=265b32c00a3d5a74c9c7c1e6dae7e64596b2bb5cfd08b895db99250a9cdebc56, height=1, index=0)
+2025-11-01T08:13:49Z [nanoochain_wallet] AddToWallet bc9db68aab33c38066a2aa8b8b994ae75eed56f8b7f1546cf04f9ebf91ee847e  new Confirmed (block=193c277d37d315eb819f25d15003a7317b472160e3a6dab7a1a91a7fb7745674, height=2, index=0)
+2025-11-01T08:13:49Z [nanoochain_wallet] AddToWallet 25336d391450d8748bf5559f2a2d806b2e32a32be0877afb41a5c2b3b7aef41e  new Confirmed (block=3555eda9e8e9910b4714610ae407c15deca48fa9f66f2ca2ae531f1df705ea0b, height=3, index=0)
+2025-11-01T08:13:49Z [nanoochain_wallet] AddToWallet 3c390fe1d66b904e841af3689d899456ff4e21a8617d09627112612a68a8da9b  new Confirmed (block=0185df6b4c996d493644ae2eb168540e3d78677974b53db04e5422f927be9236, height=4, index=0)
+2025-11-01T08:13:49Z [nanoochain_wallet] AddToWallet 151cffdc145dc4c7f70e395861ce79c3071984d24042655fd055ee1575259356  new Confirmed (block=03f053e5195ef8fe99fec276ecb658cceb851ee56bb34e250fa08cbe8555d1b7, height=5, index=0)
+2025-11-01T08:13:49Z UpdateTip: new best=774c3d9bc1479f0616dca39327022f31f3ca6ecbb170a5af50752b17002f9f18 height=6 version=0x20000000 log2_work=3.807355 tx=7 date='2025-11-01T08:13:51Z' progress=1.000000 cache=0.3MiB(6txo)
+2025-11-01T08:13:49Z CreateNewBlock(): block weight: 884 txs: 0 fees: 0 sigops 400
+2025-11-01T08:13:49Z UpdateTip: new best=60f18efc5d7088a876bae7b459a09f3b1e738a3635f46b763dfe85fe559dd831 height=7 version=0x20000000 log2_work=4.000000 tx=8 date='2025-11-01T08:13:51Z' progress=1.000000 cache=0.3MiB(7txo)
+2025-11-01T08:13:49Z CreateNewBlock(): block weight: 884 txs: 0 fees: 0 sigops 400
+2025-11-01T08:13:49Z UpdateTip: new best=3b2946f1f04404f63a0814fd6a38bd95dcd3fbd63f1931e1fab11f4a289f8a5b height=8 version=0x20000000 log2_work=4.169925 tx=9 date='2025-11-01T08:13:52Z' progress=1.000000 cache=0.3MiB(8txo)
+2025-11-01T08:13:49Z CreateNewBlock(): block weight: 884 txs: 0 fees: 0 sigops 400
+2025-11-01T08:13:49Z UpdateTip: new best=6b83d75033b4b0f860e33b6be8d35de664864120420e5cb29f5ed42bb3ba9c00 height=9 version=0x20000000 log2_work=4.321928 tx=10 date='2025-11-01T08:13:52Z' progress=1.000000 cache=0.3MiB(9txo)
+2025-11-01T08:13:49Z CreateNewBlock(): block weight: 884 txs: 0 fees: 0 sigops 400
+2025-11-01T08:13:49Z UpdateTip: new best=09071707463cdd7d01174e39e38c33c77d20da0d20cf343b29ed177534601c05 height=10 version=0x20000000 log2_work=4.459432 tx=11 date='2025-11-01T08:13:52Z' progress=1.000000 cache=0.3MiB(10txo)
+2025-11-01T08:13:49Z [nanoochain_wallet] AddToWallet 920e2f80bde7d47385cbdf3b0e14a872543fd358a7703e749d8ae65402d1c0f5  new Confirmed (block=774c3d9bc1479f0616dca39327022f31f3ca6ecbb170a5af50752b17002f9f18, height=6, index=0)
+2025-11-01T08:13:49Z [nanoochain_wallet] AddToWallet 0d62a2beed03a41f9c61dc2c3581ca004898b9963e2649316e400404385eb562  new Confirmed (block=60f18efc5d7088a876bae7b459a09f3b1e738a3635f46b763dfe85fe559dd831, height=7, index=0)
+2025-11-01T08:13:49Z [nanoochain_wallet] AddToWallet a9fbb6bcc85c01adcaf365736c7d708f7c80b1e76609dca3b10fe43ab4582474  new Confirmed (block=3b2946f1f04404f63a0814fd6a38bd95dcd3fbd63f1931e1fab11f4a289f8a5b, height=8, index=0)
+2025-11-01T08:13:49Z [nanoochain_wallet] AddToWallet 5855f0531418d15fc7c0e636378624138465ad519b079ba8c51e80a0d932f7b6  new Confirmed (block=6b83d75033b4b0f860e33b6be8d35de664864120420e5cb29f5ed42bb3ba9c00, height=9, index=0)
+2025-11-01T08:13:49Z [nanoochain_wallet] AddToWallet f637f8609bce418b79c4d0f4286354fe462c702a0d8e46aba4e550b8a6d44901  new Confirmed (block=09071707463cdd7d01174e39e38c33c77d20da0d20cf343b29ed177534601c05, height=10, index=0)
+2025-11-01T08:14:03Z CreateNewBlock(): block weight: 884 txs: 0 fees: 0 sigops 400
+2025-11-01T08:14:03Z UpdateTip: new best=755a9f5c03c970489fbf0ab799d59806ae113035ebd08591e5aa815ede873591 height=11 version=0x20000000 log2_work=4.584963 tx=12 date='2025-11-01T08:14:03Z' progress=1.000000 cache=0.3MiB(11txo)
+2025-11-01T08:14:03Z CreateNewBlock(): block weight: 884 txs: 0 fees: 0 sigops 400
+2025-11-01T08:14:03Z UpdateTip: new best=3b755a9bb365fd58fd25278d7c6db56b6ee78fa66aec16ceec1e0071545de6df height=12 version=0x20000000 log2_work=4.700440 tx=13 date='2025-11-01T08:14:03Z' progress=1.000000 cache=0.3MiB(12txo)
+2025-11-01T08:14:03Z CreateNewBlock(): block weight: 884 txs: 0 fees: 0 sigops 400
+2025-11-01T08:14:03Z UpdateTip: new best=45023d993a1ec2c27259f38d85d41aa27df8569654d12565558ebfa8b23adb8f height=13 version=0x20000000 log2_work=4.807355 tx=14 date='2025-11-01T08:14:03Z' progress=1.000000 cache=0.3MiB(13txo)
+2025-11-01T08:14:03Z CreateNewBlock(): block weight: 884 txs: 0 fees: 0 sigops 400
+2025-11-01T08:14:03Z UpdateTip: new best=0abae461d82a3b33f5748fb9c3a379945306d2c5ae24951c06901f7a45af1330 height=14 version=0x20000000 log2_work=4.906891 tx=15 date='2025-11-01T08:14:03Z' progress=1.000000 cache=0.3MiB(14txo)
+2025-11-01T08:14:03Z CreateNewBlock(): block weight: 884 txs: 0 fees: 0 sigops 400
+2025-11-01T08:14:03Z UpdateTip: new best=6023e243c9b2f9e6703a738cb52fabf89c24b4697368b61d053c2ddd0f29df56 height=15 version=0x20000000 log2_work=5.000000 tx=16 date='2025-11-01T08:14:03Z' progress=1.000000 cache=0.3MiB(15txo)
+2025-11-01T08:14:03Z CreateNewBlock(): block weight: 884 txs: 0 fees: 0 sigops 400
+2025-11-01T08:14:03Z [nanoochain_wallet] AddToWallet 4f7c4a5ce95bdd38604677f8a8a4cb1bc273c0eaede1efb64d3bc9969fdb6a72  new Confirmed (block=755a9f5c03c970489fbf0ab799d59806ae113035ebd08591e5aa815ede873591, height=11, index=0)
+2025-11-01T08:14:03Z [nanoochain_wallet] AddToWallet e918313bf437a9a13ca8c6f833fa41c770b79a235e0706b7f641f72d452fa07d  new Confirmed (block=3b755a9bb365fd58fd25278d7c6db56b6ee78fa66aec16ceec1e0071545de6df, height=12, index=0)
+2025-11-01T08:14:03Z [nanoochain_wallet] AddToWallet 03096151a48050369178637ddd94e724951c34f87da82df90915c5f14eca22d8  new Confirmed (block=45023d993a1ec2c27259f38d85d41aa27df8569654d12565558ebfa8b23adb8f, height=13, index=0)
+2025-11-01T08:14:03Z [nanoochain_wallet] AddToWallet b0a1b2e985ccb5a223c3e0fe2c2014cc29aed5eac81bf805c7fdd3f706eb4d7b  new Confirmed (block=0abae461d82a3b33f5748fb9c3a379945306d2c5ae24951c06901f7a45af1330, height=14, index=0)
+2025-11-01T08:14:03Z [nanoochain_wallet] AddToWallet bddd6db8b8718c5e81563fc554631b269244cfb3e9f3a5d4aeefd0d1bb189cdb  new Confirmed (block=6023e243c9b2f9e6703a738cb52fabf89c24b4697368b61d053c2ddd0f29df56, height=15, index=0)
+2025-11-01T08:14:03Z UpdateTip: new best=771ef36903b442378369d8f5523c4227f973ce2e0a8b9226af6518b1c3523d5f height=16 version=0x20000000 log2_work=5.087463 tx=17 date='2025-11-01T08:14:03Z' progress=1.000000 cache=0.3MiB(16txo)
+2025-11-01T08:14:03Z CreateNewBlock(): block weight: 888 txs: 0 fees: 0 sigops 400
+2025-11-01T08:14:03Z UpdateTip: new best=0f0c2d3231e3492e340fd85572966cd45759212f9c42438fcccfba6bc80a4268 height=17 version=0x20000000 log2_work=5.169925 tx=18 date='2025-11-01T08:14:04Z' progress=1.000000 cache=0.3MiB(17txo)
+2025-11-01T08:14:03Z CreateNewBlock(): block weight: 888 txs: 0 fees: 0 sigops 400
+2025-11-01T08:14:03Z UpdateTip: new best=1a4eabaae0bb6a94bb69f2545bf6bb51efa15420c439a003922c0870a3f6f452 height=18 version=0x20000000 log2_work=5.247928 tx=19 date='2025-11-01T08:14:04Z' progress=1.000000 cache=0.3MiB(18txo)
+2025-11-01T08:14:03Z CreateNewBlock(): block weight: 888 txs: 0 fees: 0 sigops 400
+2025-11-01T08:14:03Z UpdateTip: new best=28e313a7f7805a37d0f7501d636a09990c5a35be7862968f88f1e8860c62b4a0 height=19 version=0x20000000 log2_work=5.321928 tx=20 date='2025-11-01T08:14:04Z' progress=1.000000 cache=0.3MiB(19txo)
+2025-11-01T08:14:03Z CreateNewBlock(): block weight: 888 txs: 0 fees: 0 sigops 400
+2025-11-01T08:14:03Z UpdateTip: new best=44b04f0d7101aa9c73bdd323dd299578a1c8c60fb7a3c833224ee11c1b399d08 height=20 version=0x20000000 log2_work=5.392317 tx=21 date='2025-11-01T08:14:04Z' progress=1.000000 cache=0.3MiB(20txo)
+2025-11-01T08:14:03Z CreateNewBlock(): block weight: 888 txs: 0 fees: 0 sigops 400
+2025-11-01T08:14:03Z [nanoochain_wallet] AddToWallet 98ccbdd06449c74b38f98187b00ad81a698698448c9383298bb08a7d1c466f7e  new Confirmed (block=771ef36903b442378369d8f5523c4227f973ce2e0a8b9226af6518b1c3523d5f, height=16, index=0)
+2025-11-01T08:14:03Z [nanoochain_wallet] AddToWallet 0a92d89b70fa7edec708b9c67c38d755b72ce351f3b7d8c79fc3bdce8fc3fdce  new Confirmed (block=0f0c2d3231e3492e340fd85572966cd45759212f9c42438fcccfba6bc80a4268, height=17, index=0)
+2025-11-01T08:14:03Z [nanoochain_wallet] AddToWallet 03ff871c7c88877d814268def4fa4a1b40918591c059242226964abdbe67dd76  new Confirmed (block=1a4eabaae0bb6a94bb69f2545bf6bb51efa15420c439a003922c0870a3f6f452, height=18, index=0)
+2025-11-01T08:14:03Z [nanoochain_wallet] AddToWallet 6c7e2da4d49b9847dc9080facd3eaae8701122d8fe98dc356b547b61e0cc199e  new Confirmed (block=28e313a7f7805a37d0f7501d636a09990c5a35be7862968f88f1e8860c62b4a0, height=19, index=0)
+2025-11-01T08:14:03Z [nanoochain_wallet] AddToWallet f202f08dd95fb196b54e2cc259f3eaf09f700e6f83131ace050d4567eba51fc5  new Confirmed (block=44b04f0d7101aa9c73bdd323dd299578a1c8c60fb7a3c833224ee11c1b399d08, height=20, index=0)
+2025-11-01T08:14:03Z UpdateTip: new best=75228d4713f8c64e7d68c2d2a8e300314c29fb3f36a9eec06dcd90ddadc5e7ce height=21 version=0x20000000 log2_work=5.459432 tx=22 date='2025-11-01T08:14:04Z' progress=1.000000 cache=0.3MiB(21txo)
+2025-11-01T08:14:03Z CreateNewBlock(): block weight: 888 txs: 0 fees: 0 sigops 400
+2025-11-01T08:14:03Z UpdateTip: new best=71b5b5853fcde82c0f4a9534b174f1f1c242cca8998ade13a1b95ac8454d9f34 height=22 version=0x20000000 log2_work=5.523562 tx=23 date='2025-11-01T08:14:04Z' progress=1.000000 cache=0.3MiB(22txo)
+2025-11-01T08:14:03Z CreateNewBlock(): block weight: 888 txs: 0 fees: 0 sigops 400
+2025-11-01T08:14:03Z UpdateTip: new best=7ca4752408d389f92c617c9e034829ef7e01fc26b624d9f9726c95e0b995dfcc height=23 version=0x20000000 log2_work=5.584963 tx=24 date='2025-11-01T08:14:05Z' progress=1.000000 cache=0.3MiB(23txo)
+2025-11-01T08:14:03Z CreateNewBlock(): block weight: 888 txs: 0 fees: 0 sigops 400
+2025-11-01T08:14:03Z UpdateTip: new best=35018bb3c01cb80d64d7cef657ac6e4c8588a6e30265168d2bdab5330b9ec058 height=24 version=0x20000000 log2_work=5.643856 tx=25 date='2025-11-01T08:14:05Z' progress=1.000000 cache=0.3MiB(24txo)
+2025-11-01T08:14:03Z CreateNewBlock(): block weight: 888 txs: 0 fees: 0 sigops 400
+2025-11-01T08:14:03Z UpdateTip: new best=2a97f2a273e7a2f27385d0f31e9e51820989424ad3245eae8b147b1e94912ad6 height=25 version=0x20000000 log2_work=5.700440 tx=26 date='2025-11-01T08:14:05Z' progress=1.000000 cache=0.3MiB(25txo)
+2025-11-01T08:14:03Z CreateNewBlock(): block weight: 888 txs: 0 fees: 0 sigops 400
+2025-11-01T08:14:03Z [nanoochain_wallet] AddToWallet 990292b7592ea0cd8bf1099a18a542562a614f24b01dd312b893fa1ed9960e4a  new Confirmed (block=75228d4713f8c64e7d68c2d2a8e300314c29fb3f36a9eec06dcd90ddadc5e7ce, height=21, index=0)
+2025-11-01T08:14:03Z [nanoochain_wallet] AddToWallet 1b6e71e4fb9feef0357ddc6d252c4fed80979b3759d14eee5c7a511be107ffd6  new Confirmed (block=71b5b5853fcde82c0f4a9534b174f1f1c242cca8998ade13a1b95ac8454d9f34, height=22, index=0)
+2025-11-01T08:14:03Z [nanoochain_wallet] AddToWallet 984535696a6e160e3efe5d99915583a69ac3d1e87972d75a17d73fbcc70a2af7  new Confirmed (block=7ca4752408d389f92c617c9e034829ef7e01fc26b624d9f9726c95e0b995dfcc, height=23, index=0)
+2025-11-01T08:14:03Z [nanoochain_wallet] AddToWallet bf14a553295dde550b965902a6b2bee26a8b04a2cf46cf3a98ad1fd015def127  new Confirmed (block=35018bb3c01cb80d64d7cef657ac6e4c8588a6e30265168d2bdab5330b9ec058, height=24, index=0)
+2025-11-01T08:14:03Z [nanoochain_wallet] AddToWallet 43ebad31688a8cc1251e6fad1dd06bee648675891deca5f459a6ec21147fd851  new Confirmed (block=2a97f2a273e7a2f27385d0f31e9e51820989424ad3245eae8b147b1e94912ad6, height=25, index=0)
+2025-11-01T08:14:03Z UpdateTip: new best=51f14f325a927caea9f35d89f2d87c32672f76f64d28d61928347c30a01dc56d height=26 version=0x20000000 log2_work=5.754888 tx=27 date='2025-11-01T08:14:05Z' progress=1.000000 cache=0.3MiB(26txo)
+2025-11-01T08:14:03Z CreateNewBlock(): block weight: 888 txs: 0 fees: 0 sigops 400
+2025-11-01T08:14:03Z UpdateTip: new best=49ab00163cc19fd5325aa0ed7e31ef932f05f53c4d253a37ff5748250377fbc5 height=27 version=0x20000000 log2_work=5.807355 tx=28 date='2025-11-01T08:14:05Z' progress=1.000000 cache=0.3MiB(27txo)
+2025-11-01T08:14:03Z CreateNewBlock(): block weight: 888 txs: 0 fees: 0 sigops 400
+2025-11-01T08:14:03Z UpdateTip: new best=2fec175563fe97271823f914d92bf4322729cfdccabbfa55d84ebff3d9389512 height=28 version=0x20000000 log2_work=5.857981 tx=29 date='2025-11-01T08:14:05Z' progress=1.000000 cache=0.3MiB(28txo)
+2025-11-01T08:14:03Z CreateNewBlock(): block weight: 888 txs: 0 fees: 0 sigops 400
+2025-11-01T08:14:03Z UpdateTip: new best=588440032ccc206f434021556168e16f03b3d058e700df7936c0902669f52d99 height=29 version=0x20000000 log2_work=5.906891 tx=30 date='2025-11-01T08:14:06Z' progress=1.000000 cache=0.3MiB(29txo)
+2025-11-01T08:14:03Z CreateNewBlock(): block weight: 888 txs: 0 fees: 0 sigops 400
+2025-11-01T08:14:03Z UpdateTip: new best=2e5950d077c3711e8e079851602ae7bbb714a800264d05a50cd9a22c99789aaf height=30 version=0x20000000 log2_work=5.954196 tx=31 date='2025-11-01T08:14:06Z' progress=1.000000 cache=0.3MiB(30txo)
+2025-11-01T08:14:03Z CreateNewBlock(): block weight: 888 txs: 0 fees: 0 sigops 400
+2025-11-01T08:14:03Z [nanoochain_wallet] AddToWallet 2ccf2e26c4a11a52194dacd598dce157e4c2b1edca39b88fae7d0cdba145634b  new Confirmed (block=51f14f325a927caea9f35d89f2d87c32672f76f64d28d61928347c30a01dc56d, height=26, index=0)
+2025-11-01T08:14:03Z [nanoochain_wallet] AddToWallet dc8b0413a203b00931178d3d7eaa0c8007e9ed001f1ed5af8833d34c2960ce07  new Confirmed (block=49ab00163cc19fd5325aa0ed7e31ef932f05f53c4d253a37ff5748250377fbc5, height=27, index=0)
+2025-11-01T08:14:03Z [nanoochain_wallet] AddToWallet 7e78e80a8fba99458ebd4ed81c8f8f4bb59071d5f6f10f141291452625208dc5  new Confirmed (block=2fec175563fe97271823f914d92bf4322729cfdccabbfa55d84ebff3d9389512, height=28, index=0)
+2025-11-01T08:14:03Z [nanoochain_wallet] AddToWallet 2e68537b0ef840d032d18b68c1a154fb4a673075326bee3fdfba61f0a25a3959  new Confirmed (block=588440032ccc206f434021556168e16f03b3d058e700df7936c0902669f52d99, height=29, index=0)
+2025-11-01T08:14:03Z [nanoochain_wallet] AddToWallet 05432a71b6f8871c5bfcc9bb336d211112b4c6f0cd39776434d2f161ae29fc93  new Confirmed (block=2e5950d077c3711e8e079851602ae7bbb714a800264d05a50cd9a22c99789aaf, height=30, index=0)
+2025-11-01T08:14:03Z UpdateTip: new best=5efba9d77fea203cc8f4b8578852af041a6a251d00e76e7609de5eebbe8ca6c0 height=31 version=0x20000000 log2_work=6.000000 tx=32 date='2025-11-01T08:14:06Z' progress=1.000000 cache=0.3MiB(31txo)
+2025-11-01T08:14:03Z CreateNewBlock(): block weight: 888 txs: 0 fees: 0 sigops 400
+2025-11-01T08:14:03Z UpdateTip: new best=6a109b0927e93dc7067ff7242c675212aa5d8f1bdbb6bac87baf7b173270ef32 height=32 version=0x20000000 log2_work=6.044394 tx=33 date='2025-11-01T08:14:06Z' progress=1.000000 cache=0.3MiB(32txo)
+2025-11-01T08:14:03Z CreateNewBlock(): block weight: 888 txs: 0 fees: 0 sigops 400
+2025-11-01T08:14:03Z UpdateTip: new best=450c0e2b64172ccac4d940dadbba874b5d3fecd67c784ebc826e3aff844850c5 height=33 version=0x20000000 log2_work=6.087463 tx=34 date='2025-11-01T08:14:06Z' progress=1.000000 cache=0.3MiB(33txo)
+2025-11-01T08:14:03Z CreateNewBlock(): block weight: 888 txs: 0 fees: 0 sigops 400
+2025-11-01T08:14:03Z UpdateTip: new best=1fcf8db0c846984a49deb9267c27d93d056699fbe327c1fc7590f094ad40642a height=34 version=0x20000000 log2_work=6.129283 tx=35 date='2025-11-01T08:14:06Z' progress=1.000000 cache=0.3MiB(34txo)
+2025-11-01T08:14:03Z CreateNewBlock(): block weight: 888 txs: 0 fees: 0 sigops 400
+2025-11-01T08:14:03Z UpdateTip: new best=4230c62eb675abbdd4f4a70109d8372d71ba8783cdbcd397fe65853e36daeffc height=35 version=0x20000000 log2_work=6.169925 tx=36 date='2025-11-01T08:14:07Z' progress=1.000000 cache=0.3MiB(35txo)
+2025-11-01T08:14:03Z CreateNewBlock(): block weight: 888 txs: 0 fees: 0 sigops 400
+2025-11-01T08:14:03Z [nanoochain_wallet] AddToWallet 2b93d8b284a7ae0eb3891f1a1670d19315eaf45c34fb0240165c80ca9e1787ce  new Confirmed (block=5efba9d77fea203cc8f4b8578852af041a6a251d00e76e7609de5eebbe8ca6c0, height=31, index=0)
+2025-11-01T08:14:03Z [nanoochain_wallet] AddToWallet bbb8c5558af15d394156d280c776e86fa11e6540c443c71ae41ba9600d3e9b4f  new Confirmed (block=6a109b0927e93dc7067ff7242c675212aa5d8f1bdbb6bac87baf7b173270ef32, height=32, index=0)
+2025-11-01T08:14:03Z [nanoochain_wallet] AddToWallet 82d8a50d84eaedd22576be81c5ecc3031d782d7aa9ac090dfdc0d498ceb82ff3  new Confirmed (block=450c0e2b64172ccac4d940dadbba874b5d3fecd67c784ebc826e3aff844850c5, height=33, index=0)
+2025-11-01T08:14:03Z [nanoochain_wallet] AddToWallet e1bfb82dbf23b51064c73264871a46e33ad89ad459b718155d494321b72fefa7  new Confirmed (block=1fcf8db0c846984a49deb9267c27d93d056699fbe327c1fc7590f094ad40642a, height=34, index=0)
+2025-11-01T08:14:03Z [nanoochain_wallet] AddToWallet 1feeb81a07555a14a4a37ccc50fce07b9a060f7a8e0a5b0e5798516f4e208878  new Confirmed (block=4230c62eb675abbdd4f4a70109d8372d71ba8783cdbcd397fe65853e36daeffc, height=35, index=0)
+2025-11-01T08:14:03Z UpdateTip: new best=380c7c78971941d3cc672c80d301bffde847594f437e2bfbd74c8228ebc45eab height=36 version=0x20000000 log2_work=6.209453 tx=37 date='2025-11-01T08:14:07Z' progress=1.000000 cache=0.3MiB(36txo)
+2025-11-01T08:14:03Z CreateNewBlock(): block weight: 888 txs: 0 fees: 0 sigops 400
+2025-11-01T08:14:03Z UpdateTip: new best=60ba371475dd4edcaaecd79e726588dee942f5c26798ea2cbdba8dfaedcfa78a height=37 version=0x20000000 log2_work=6.247928 tx=38 date='2025-11-01T08:14:07Z' progress=1.000000 cache=0.3MiB(37txo)
+2025-11-01T08:14:03Z CreateNewBlock(): block weight: 888 txs: 0 fees: 0 sigops 400
+2025-11-01T08:14:03Z UpdateTip: new best=2668e8ea0c5793c60ea7913f438a78f67b8d0a2dc9dedf379e619b298c14f46f height=38 version=0x20000000 log2_work=6.285402 tx=39 date='2025-11-01T08:14:07Z' progress=1.000000 cache=0.3MiB(38txo)
+2025-11-01T08:14:03Z CreateNewBlock(): block weight: 888 txs: 0 fees: 0 sigops 400
+2025-11-01T08:14:03Z UpdateTip: new best=6d597ba9ec2c7ef59d561481205311cabcafe5870d7de49de3783f97cd4b9b1b height=39 version=0x20000000 log2_work=6.321928 tx=40 date='2025-11-01T08:14:07Z' progress=1.000000 cache=0.3MiB(39txo)
+2025-11-01T08:14:03Z CreateNewBlock(): block weight: 888 txs: 0 fees: 0 sigops 400
+2025-11-01T08:14:03Z UpdateTip: new best=29686e571a703e3f9f2d163cee2e075f3a306a83c505742042ca10c4eaa93067 height=40 version=0x20000000 log2_work=6.357552 tx=41 date='2025-11-01T08:14:07Z' progress=1.000000 cache=0.3MiB(40txo)
+2025-11-01T08:14:03Z CreateNewBlock(): block weight: 888 txs: 0 fees: 0 sigops 400
+2025-11-01T08:14:03Z [nanoochain_wallet] AddToWallet 479bd648276bcf9eacf79f69f40ba64dfbfff8fc89385dbe4f6b2e82d477e9cb  new Confirmed (block=380c7c78971941d3cc672c80d301bffde847594f437e2bfbd74c8228ebc45eab, height=36, index=0)
+2025-11-01T08:14:03Z [nanoochain_wallet] AddToWallet de5976a852a7758e5dcd35ec0b098afb9f7e8bdbcbf888107ef64f8771b7305d  new Confirmed (block=60ba371475dd4edcaaecd79e726588dee942f5c26798ea2cbdba8dfaedcfa78a, height=37, index=0)
+2025-11-01T08:14:03Z [nanoochain_wallet] AddToWallet f0b9feae0fe60f6cb6921054a0d0fb36e86ffd78ec5186bb1261b582bbc7a0e6  new Confirmed (block=2668e8ea0c5793c60ea7913f438a78f67b8d0a2dc9dedf379e619b298c14f46f, height=38, index=0)
+2025-11-01T08:14:03Z [nanoochain_wallet] AddToWallet 64798f13f7671ec4c72063851024f63ccff2a878491a036fa47b75051c1813db  new Confirmed (block=6d597ba9ec2c7ef59d561481205311cabcafe5870d7de49de3783f97cd4b9b1b, height=39, index=0)
+2025-11-01T08:14:03Z [nanoochain_wallet] AddToWallet 604f7c35a66c5da24a7c70503d32ee9944974d3b63be042088969fb3740a61b1  new Confirmed (block=29686e571a703e3f9f2d163cee2e075f3a306a83c505742042ca10c4eaa93067, height=40, index=0)
+2025-11-01T08:14:03Z UpdateTip: new best=78d02fe44d9a46e4bfe819c3826470301415ebae6ac69af40009adb8638456fd height=41 version=0x20000000 log2_work=6.392317 tx=42 date='2025-11-01T08:14:08Z' progress=1.000000 cache=0.3MiB(41txo)
+2025-11-01T08:14:03Z CreateNewBlock(): block weight: 888 txs: 0 fees: 0 sigops 400
+2025-11-01T08:14:03Z UpdateTip: new best=3a50cce7f0c4d9d9785fea880124697821d3c6af6b4ce4937a8fa8d6573a7616 height=42 version=0x20000000 log2_work=6.426265 tx=43 date='2025-11-01T08:14:08Z' progress=1.000000 cache=0.3MiB(42txo)
+2025-11-01T08:14:03Z CreateNewBlock(): block weight: 888 txs: 0 fees: 0 sigops 400
+2025-11-01T08:14:03Z UpdateTip: new best=67e096523c1b1233f497f3d676ace7dc28f9512ea79c63e40cdac538d4d09c04 height=43 version=0x20000000 log2_work=6.459432 tx=44 date='2025-11-01T08:14:08Z' progress=1.000000 cache=0.3MiB(43txo)
+2025-11-01T08:14:03Z CreateNewBlock(): block weight: 888 txs: 0 fees: 0 sigops 400
+2025-11-01T08:14:03Z UpdateTip: new best=6d98c64e94f0d06d34d719759a31ff87da9e91b44e25bd0c39ccd10859ce41a5 height=44 version=0x20000000 log2_work=6.491853 tx=45 date='2025-11-01T08:14:08Z' progress=1.000000 cache=0.3MiB(44txo)
+2025-11-01T08:14:03Z CreateNewBlock(): block weight: 888 txs: 0 fees: 0 sigops 400
+2025-11-01T08:14:03Z UpdateTip: new best=7aa789f3911d5218e4be129a94d456582cbaab0cec667ba4f449d0c325fcac9e height=45 version=0x20000000 log2_work=6.523562 tx=46 date='2025-11-01T08:14:08Z' progress=1.000000 cache=0.3MiB(45txo)
+2025-11-01T08:14:03Z CreateNewBlock(): block weight: 888 txs: 0 fees: 0 sigops 400
+2025-11-01T08:14:03Z [nanoochain_wallet] AddToWallet 47c36e7dbf5e20384167856b2cee2d1a2a7bb2270622314945c0067522863c0e  new Confirmed (block=78d02fe44d9a46e4bfe819c3826470301415ebae6ac69af40009adb8638456fd, height=41, index=0)
+2025-11-01T08:14:03Z [nanoochain_wallet] AddToWallet 3573ae396746db92345853520027c7b3c4d97d93cda041a4e9f4cac3950b414f  new Confirmed (block=3a50cce7f0c4d9d9785fea880124697821d3c6af6b4ce4937a8fa8d6573a7616, height=42, index=0)
+2025-11-01T08:14:03Z [nanoochain_wallet] AddToWallet c05d7d1e45a025eec2ee9ae6768ae2d75e175895c93aa1ec331f10082dae2729  new Confirmed (block=67e096523c1b1233f497f3d676ace7dc28f9512ea79c63e40cdac538d4d09c04, height=43, index=0)
+2025-11-01T08:14:03Z [nanoochain_wallet] AddToWallet b504bbcbbacc425fdfb039d827b5e364c834f77ae2219d538b567c3c383bfcd8  new Confirmed (block=6d98c64e94f0d06d34d719759a31ff87da9e91b44e25bd0c39ccd10859ce41a5, height=44, index=0)
+2025-11-01T08:14:03Z [nanoochain_wallet] AddToWallet 3de6c969488e56cb27e9fdfd82fd862913dc24cb58d4ed0ddec8c44bd8639f0f  new Confirmed (block=7aa789f3911d5218e4be129a94d456582cbaab0cec667ba4f449d0c325fcac9e, height=45, index=0)
+2025-11-01T08:14:03Z UpdateTip: new best=647be5d948940f4aadab2d8f82b7099cde5c2a94a0612d7f5bd9ba05ba1a62ad height=46 version=0x20000000 log2_work=6.554589 tx=47 date='2025-11-01T08:14:08Z' progress=1.000000 cache=0.3MiB(46txo)
+2025-11-01T08:14:03Z CreateNewBlock(): block weight: 888 txs: 0 fees: 0 sigops 400
+2025-11-01T08:14:03Z UpdateTip: new best=4e0fb450ef29c1e1f458ee2faa525bb359978ba7fb4ac6153925393239c43e3a height=47 version=0x20000000 log2_work=6.584963 tx=48 date='2025-11-01T08:14:09Z' progress=1.000000 cache=0.3MiB(47txo)
+2025-11-01T08:14:03Z CreateNewBlock(): block weight: 888 txs: 0 fees: 0 sigops 400
+2025-11-01T08:14:03Z UpdateTip: new best=60b92d8e483c26fba0813540dea266170258ccda7e69bddccfe82c0fccb1992e height=48 version=0x20000000 log2_work=6.614710 tx=49 date='2025-11-01T08:14:09Z' progress=1.000000 cache=0.3MiB(48txo)
+2025-11-01T08:14:03Z CreateNewBlock(): block weight: 888 txs: 0 fees: 0 sigops 400
+2025-11-01T08:14:03Z UpdateTip: new best=2d9499a634222c90d09f405acd00d2090199974c16b38455a2e39269da9bab62 height=49 version=0x20000000 log2_work=6.643856 tx=50 date='2025-11-01T08:14:09Z' progress=1.000000 cache=0.3MiB(49txo)
+2025-11-01T08:14:03Z CreateNewBlock(): block weight: 888 txs: 0 fees: 0 sigops 400
+2025-11-01T08:14:03Z UpdateTip: new best=5bb9a40348b267508baa425d411d2b9ebdfb6b897d874f3479d3a668479ed5a0 height=50 version=0x20000000 log2_work=6.672425 tx=51 date='2025-11-01T08:14:09Z' progress=1.000000 cache=0.3MiB(50txo)
+2025-11-01T08:14:03Z CreateNewBlock(): block weight: 888 txs: 0 fees: 0 sigops 400
+2025-11-01T08:14:03Z [nanoochain_wallet] AddToWallet 594cde2faf9aea81ac72152962fa0a19eb7c4e375cbf5b4f3fdff8863f0428c1  new Confirmed (block=647be5d948940f4aadab2d8f82b7099cde5c2a94a0612d7f5bd9ba05ba1a62ad, height=46, index=0)
+2025-11-01T08:14:03Z [nanoochain_wallet] AddToWallet 22c4e52e4c0036bb56e09dd2f6821b639a81ddf9bab6b84b22291a010b02d3f7  new Confirmed (block=4e0fb450ef29c1e1f458ee2faa525bb359978ba7fb4ac6153925393239c43e3a, height=47, index=0)
+2025-11-01T08:14:03Z [nanoochain_wallet] AddToWallet 72269e644ada9dd90a0b0ff00fbfa21f85aaf9e8b123d49f113b9af610255c57  new Confirmed (block=60b92d8e483c26fba0813540dea266170258ccda7e69bddccfe82c0fccb1992e, height=48, index=0)
+2025-11-01T08:14:03Z [nanoochain_wallet] AddToWallet 81f2ae0e584800db4d84e8f519e21bbf7871c2f281e0186184c1e5918f0f0273  new Confirmed (block=2d9499a634222c90d09f405acd00d2090199974c16b38455a2e39269da9bab62, height=49, index=0)
+2025-11-01T08:14:03Z [nanoochain_wallet] AddToWallet 3c3f8fa5f2fcbd23411d23f28f12308c3c54c86f06154d64fc6005a6e301bb4e  new Confirmed (block=5bb9a40348b267508baa425d411d2b9ebdfb6b897d874f3479d3a668479ed5a0, height=50, index=0)
+2025-11-01T08:14:03Z UpdateTip: new best=12acd04cf86c1055869734966122467371514bc72808236cb1018978bdbefc7e height=51 version=0x20000000 log2_work=6.700440 tx=52 date='2025-11-01T08:14:09Z' progress=1.000000 cache=0.3MiB(51txo)
+2025-11-01T08:14:03Z CreateNewBlock(): block weight: 888 txs: 0 fees: 0 sigops 400
+2025-11-01T08:14:03Z UpdateTip: new best=20d539d18e80e78992376caa24d625fdaeb5cab761ec87df77a1802e6c039b1e height=52 version=0x20000000 log2_work=6.727920 tx=53 date='2025-11-01T08:14:09Z' progress=1.000000 cache=0.3MiB(52txo)
+2025-11-01T08:14:03Z CreateNewBlock(): block weight: 888 txs: 0 fees: 0 sigops 400
+2025-11-01T08:14:03Z UpdateTip: new best=57cf8626879df03ca2b54c91b0bf40c3740523d99333ad8cc7e2ad7802562ca8 height=53 version=0x20000000 log2_work=6.754888 tx=54 date='2025-11-01T08:14:10Z' progress=1.000000 cache=0.3MiB(53txo)
+2025-11-01T08:14:03Z CreateNewBlock(): block weight: 888 txs: 0 fees: 0 sigops 400
+2025-11-01T08:14:03Z UpdateTip: new best=5a56ff9b5713c813b9ba1cd2b32abc9df9f88f9e2024f554ec220835390b86f6 height=54 version=0x20000000 log2_work=6.781360 tx=55 date='2025-11-01T08:14:10Z' progress=1.000000 cache=0.3MiB(54txo)
+2025-11-01T08:14:03Z CreateNewBlock(): block weight: 888 txs: 0 fees: 0 sigops 400
+2025-11-01T08:14:03Z UpdateTip: new best=096cc76134b8c7afb99a98b719127891f3884e1c547a747848370edb8984b118 height=55 version=0x20000000 log2_work=6.807355 tx=56 date='2025-11-01T08:14:10Z' progress=1.000000 cache=0.3MiB(55txo)
+2025-11-01T08:14:03Z CreateNewBlock(): block weight: 888 txs: 0 fees: 0 sigops 400
+2025-11-01T08:14:03Z [nanoochain_wallet] AddToWallet 11f93b7faa252add8ead764447a227222b0b791d34eb11140666288218cf5deb  new Confirmed (block=12acd04cf86c1055869734966122467371514bc72808236cb1018978bdbefc7e, height=51, index=0)
+2025-11-01T08:14:03Z [nanoochain_wallet] AddToWallet ab4358e9770cfcfee694c91d75e960e252346df9ff92dc4dadb8ea8869f2febd  new Confirmed (block=20d539d18e80e78992376caa24d625fdaeb5cab761ec87df77a1802e6c039b1e, height=52, index=0)
+2025-11-01T08:14:03Z [nanoochain_wallet] AddToWallet 592ff138fe918d2008b6ed2b71218af248903af6753960ca680f09e16e0c8857  new Confirmed (block=57cf8626879df03ca2b54c91b0bf40c3740523d99333ad8cc7e2ad7802562ca8, height=53, index=0)
+2025-11-01T08:14:03Z [nanoochain_wallet] AddToWallet 3ee77568bfceb3adf296eda9c52143bdde837b2128133282c647acaa222c7661  new Confirmed (block=5a56ff9b5713c813b9ba1cd2b32abc9df9f88f9e2024f554ec220835390b86f6, height=54, index=0)
+2025-11-01T08:14:03Z [nanoochain_wallet] AddToWallet 54a10e4f62f0724ebde2dab35a16167ddc5cc70be75bb7abd11f0f9fc521acf2  new Confirmed (block=096cc76134b8c7afb99a98b719127891f3884e1c547a747848370edb8984b118, height=55, index=0)
+2025-11-01T08:14:03Z UpdateTip: new best=34944dfc838fa6e9e04fa6fcef8b9da562bfd1e65e24514398e423f909db7562 height=56 version=0x20000000 log2_work=6.832890 tx=57 date='2025-11-01T08:14:10Z' progress=1.000000 cache=0.3MiB(56txo)
+2025-11-01T08:14:03Z CreateNewBlock(): block weight: 888 txs: 0 fees: 0 sigops 400
+2025-11-01T08:14:03Z UpdateTip: new best=35a16ce8931a41a4a3d82dbdfe73fba5d2dc789eda2fb9e24b92149d26acbb98 height=57 version=0x20000000 log2_work=6.857981 tx=58 date='2025-11-01T08:14:10Z' progress=1.000000 cache=0.3MiB(57txo)
+2025-11-01T08:14:03Z CreateNewBlock(): block weight: 888 txs: 0 fees: 0 sigops 400
+2025-11-01T08:14:03Z UpdateTip: new best=2a377b5e8237938fad7f46c276f559b976c731faa8b27861f7f3f60e2aa1791e height=58 version=0x20000000 log2_work=6.882643 tx=59 date='2025-11-01T08:14:10Z' progress=1.000000 cache=0.3MiB(58txo)
+2025-11-01T08:14:03Z CreateNewBlock(): block weight: 888 txs: 0 fees: 0 sigops 400
+2025-11-01T08:14:03Z UpdateTip: new best=52688d4b089083a30bc83a598048f4d851b0c76a52937e8ea4a67b517b5809e9 height=59 version=0x20000000 log2_work=6.906891 tx=60 date='2025-11-01T08:14:11Z' progress=1.000000 cache=0.3MiB(59txo)
+2025-11-01T08:14:03Z CreateNewBlock(): block weight: 888 txs: 0 fees: 0 sigops 400
+2025-11-01T08:14:03Z UpdateTip: new best=172f8e92e7b610c54a1190281aa64e90dfb38bc432524ec6b82a57a8d36c4e80 height=60 version=0x20000000 log2_work=6.930737 tx=61 date='2025-11-01T08:14:11Z' progress=1.000000 cache=0.3MiB(60txo)
+2025-11-01T08:14:03Z CreateNewBlock(): block weight: 888 txs: 0 fees: 0 sigops 400
+2025-11-01T08:14:03Z [nanoochain_wallet] AddToWallet 38bd53a3d5555cd581d256fe7db32f7b4d8c3b924dd6335a2f4ad5496488a176  new Confirmed (block=34944dfc838fa6e9e04fa6fcef8b9da562bfd1e65e24514398e423f909db7562, height=56, index=0)
+2025-11-01T08:14:03Z [nanoochain_wallet] AddToWallet 010abc74a7068f8256b82ee0ca31b5ebfb7be12be2d7415a821da9edeb648a26  new Confirmed (block=35a16ce8931a41a4a3d82dbdfe73fba5d2dc789eda2fb9e24b92149d26acbb98, height=57, index=0)
+2025-11-01T08:14:03Z [nanoochain_wallet] AddToWallet 489381e02bf8eeefbf8990ef99a9a17cb976eb756e3e1cae11dee23f28337364  new Confirmed (block=2a377b5e8237938fad7f46c276f559b976c731faa8b27861f7f3f60e2aa1791e, height=58, index=0)
+2025-11-01T08:14:03Z [nanoochain_wallet] AddToWallet 366fc666e0ad4f7bb97d77075991d982367e5e831ef25d5b35052175e6c37925  new Confirmed (block=52688d4b089083a30bc83a598048f4d851b0c76a52937e8ea4a67b517b5809e9, height=59, index=0)
+2025-11-01T08:14:03Z [nanoochain_wallet] AddToWallet 6baf018d6afd88aef45acba45e05256c57172a10de2b9fb36307ccc49dfa1bee  new Confirmed (block=172f8e92e7b610c54a1190281aa64e90dfb38bc432524ec6b82a57a8d36c4e80, height=60, index=0)
+2025-11-01T08:14:03Z UpdateTip: new best=215a0bbb35732a3d0ba00b5ff35d89b7be6afb9fb657f845b831db7ceb46c51e height=61 version=0x20000000 log2_work=6.954196 tx=62 date='2025-11-01T08:14:11Z' progress=1.000000 cache=0.3MiB(61txo)
+2025-11-01T08:14:03Z CreateNewBlock(): block weight: 888 txs: 0 fees: 0 sigops 400
+2025-11-01T08:14:03Z UpdateTip: new best=3bed08114263bdcb9c7d176efb0f56282be23e12d824764838525950ff38ec44 height=62 version=0x20000000 log2_work=6.977280 tx=63 date='2025-11-01T08:14:11Z' progress=1.000000 cache=0.3MiB(62txo)
+2025-11-01T08:14:03Z CreateNewBlock(): block weight: 888 txs: 0 fees: 0 sigops 400
+2025-11-01T08:14:03Z UpdateTip: new best=27f284ce9948da2c80b89629323f678270e5e830bf059ed0022f275c8380ef37 height=63 version=0x20000000 log2_work=7.000000 tx=64 date='2025-11-01T08:14:11Z' progress=1.000000 cache=0.3MiB(63txo)
+2025-11-01T08:14:03Z CreateNewBlock(): block weight: 888 txs: 0 fees: 0 sigops 400
+2025-11-01T08:14:03Z UpdateTip: new best=6ec1f99484fac058b1586a31321b2a18586013c354397234fa8b06158d75f237 height=64 version=0x20000000 log2_work=7.022368 tx=65 date='2025-11-01T08:14:11Z' progress=1.000000 cache=0.3MiB(64txo)
+2025-11-01T08:14:03Z CreateNewBlock(): block weight: 888 txs: 0 fees: 0 sigops 400
+2025-11-01T08:14:03Z UpdateTip: new best=3d2dbaeaec44fe7425c57795689ed1df9ed9c1c6cb3818fe33f178a12400992d height=65 version=0x20000000 log2_work=7.044394 tx=66 date='2025-11-01T08:14:12Z' progress=1.000000 cache=0.3MiB(65txo)
+2025-11-01T08:14:03Z CreateNewBlock(): block weight: 888 txs: 0 fees: 0 sigops 400
+2025-11-01T08:14:03Z [nanoochain_wallet] AddToWallet 5ab8244eda2f296b3bfea1711bab3604783242dafd28ca56036c3a9401dd988e  new Confirmed (block=215a0bbb35732a3d0ba00b5ff35d89b7be6afb9fb657f845b831db7ceb46c51e, height=61, index=0)
+2025-11-01T08:14:03Z [nanoochain_wallet] AddToWallet 5cd440c2b5fea15102ac55eee54a16e023614978c5d07cdfebea27b5a1157a19  new Confirmed (block=3bed08114263bdcb9c7d176efb0f56282be23e12d824764838525950ff38ec44, height=62, index=0)
+2025-11-01T08:14:03Z [nanoochain_wallet] AddToWallet e483d1be36f4a7f0ac58a5d8b91cb7f340c000ded1d80a54e19737c3ddec1307  new Confirmed (block=27f284ce9948da2c80b89629323f678270e5e830bf059ed0022f275c8380ef37, height=63, index=0)
+2025-11-01T08:14:03Z [nanoochain_wallet] AddToWallet 4a99e628ad2726437564f227f15e50eeaa4709a7821bcca9119b23b56d174609  new Confirmed (block=6ec1f99484fac058b1586a31321b2a18586013c354397234fa8b06158d75f237, height=64, index=0)
+2025-11-01T08:14:03Z [nanoochain_wallet] AddToWallet b3dc66e8565c8564fe72485d72b61912d452d0452a42e14c35113b2ae4e46587  new Confirmed (block=3d2dbaeaec44fe7425c57795689ed1df9ed9c1c6cb3818fe33f178a12400992d, height=65, index=0)
+2025-11-01T08:14:03Z UpdateTip: new best=35ff60424d1645e18881c79d7fc3a3cb4d829e33c91bbc8d60b812e503dc959e height=66 version=0x20000000 log2_work=7.066089 tx=67 date='2025-11-01T08:14:12Z' progress=1.000000 cache=0.3MiB(66txo)
+2025-11-01T08:14:03Z CreateNewBlock(): block weight: 888 txs: 0 fees: 0 sigops 400
+2025-11-01T08:14:03Z UpdateTip: new best=2e6225e88cb72e07a859f4f6882181a4d0ac49072fe82d1b85c55345f06d2b66 height=67 version=0x20000000 log2_work=7.087463 tx=68 date='2025-11-01T08:14:12Z' progress=1.000000 cache=0.3MiB(67txo)
+2025-11-01T08:14:03Z CreateNewBlock(): block weight: 888 txs: 0 fees: 0 sigops 400
+2025-11-01T08:14:03Z UpdateTip: new best=590f67ef560b6f1502b6d1d4b4fddd36a15d14f037c5541ecea2ebba50d82de1 height=68 version=0x20000000 log2_work=7.108524 tx=69 date='2025-11-01T08:14:12Z' progress=1.000000 cache=0.3MiB(68txo)
+2025-11-01T08:14:03Z CreateNewBlock(): block weight: 888 txs: 0 fees: 0 sigops 400
+2025-11-01T08:14:03Z UpdateTip: new best=6f0b4599698382fb8fd342878c8ffeef25ec2b84c41263352f98c0af0f7d210d height=69 version=0x20000000 log2_work=7.129283 tx=70 date='2025-11-01T08:14:12Z' progress=1.000000 cache=0.3MiB(69txo)
+2025-11-01T08:14:03Z CreateNewBlock(): block weight: 888 txs: 0 fees: 0 sigops 400
+2025-11-01T08:14:03Z UpdateTip: new best=4dd35deb6322cbb105f9f163a1e0b23900eb9f39e2d21f37e9de64d26c9c18af height=70 version=0x20000000 log2_work=7.149747 tx=71 date='2025-11-01T08:14:12Z' progress=1.000000 cache=0.3MiB(70txo)
+2025-11-01T08:14:03Z CreateNewBlock(): block weight: 888 txs: 0 fees: 0 sigops 400
+2025-11-01T08:14:03Z [nanoochain_wallet] AddToWallet fab642ccbd38e2bbb974017b9d8b698b46b49a342a2433578e41680d272553f6  new Confirmed (block=35ff60424d1645e18881c79d7fc3a3cb4d829e33c91bbc8d60b812e503dc959e, height=66, index=0)
+2025-11-01T08:14:03Z [nanoochain_wallet] AddToWallet f7de52bd9daa3828e99c75cf9eaa8516fd96c10675d3611962011fd0f22d4c73  new Confirmed (block=2e6225e88cb72e07a859f4f6882181a4d0ac49072fe82d1b85c55345f06d2b66, height=67, index=0)
+2025-11-01T08:14:03Z [nanoochain_wallet] AddToWallet 5810e41af86a86f9fc0a66fe071740728c04064c97e205184010bb39394ccca2  new Confirmed (block=590f67ef560b6f1502b6d1d4b4fddd36a15d14f037c5541ecea2ebba50d82de1, height=68, index=0)
+2025-11-01T08:14:03Z [nanoochain_wallet] AddToWallet 3d07aecb9e6fcf95888d424695eb877b83a09dbbe0ac04ef0fde39863fcefbd7  new Confirmed (block=6f0b4599698382fb8fd342878c8ffeef25ec2b84c41263352f98c0af0f7d210d, height=69, index=0)
+2025-11-01T08:14:03Z [nanoochain_wallet] AddToWallet 5f063e4898b243f1842d5dd079adf546e1496411750f9c6bd3bf785c712788e9  new Confirmed (block=4dd35deb6322cbb105f9f163a1e0b23900eb9f39e2d21f37e9de64d26c9c18af, height=70, index=0)
+2025-11-01T08:14:03Z UpdateTip: new best=707098b83331e1c96849f3c74799f4daeb43665b4fcb40b37f55fc1eb9d0b5a5 height=71 version=0x20000000 log2_work=7.169925 tx=72 date='2025-11-01T08:14:13Z' progress=1.000000 cache=0.3MiB(71txo)
+2025-11-01T08:14:03Z CreateNewBlock(): block weight: 888 txs: 0 fees: 0 sigops 400
+2025-11-01T08:14:03Z UpdateTip: new best=4cfbebe05654216f30c5ad5039c43be88fc13ce3e739e68a4d2812ddd1e8d9a7 height=72 version=0x20000000 log2_work=7.189825 tx=73 date='2025-11-01T08:14:13Z' progress=1.000000 cache=0.3MiB(72txo)
+2025-11-01T08:14:03Z CreateNewBlock(): block weight: 888 txs: 0 fees: 0 sigops 400
+2025-11-01T08:14:03Z UpdateTip: new best=1693292db7f70d53245a8bdd1ec50d5143f0f6b8cdef156525aea0410393c7b4 height=73 version=0x20000000 log2_work=7.209453 tx=74 date='2025-11-01T08:14:13Z' progress=1.000000 cache=0.3MiB(73txo)
+2025-11-01T08:14:03Z CreateNewBlock(): block weight: 888 txs: 0 fees: 0 sigops 400
+2025-11-01T08:14:03Z UpdateTip: new best=0fcb6f7f8c0bfc20642aabffee9a1ca5b271ecada3fb469e9a16eab3dc54881c height=74 version=0x20000000 log2_work=7.228819 tx=75 date='2025-11-01T08:14:13Z' progress=1.000000 cache=0.3MiB(74txo)
+2025-11-01T08:14:03Z CreateNewBlock(): block weight: 888 txs: 0 fees: 0 sigops 400
+2025-11-01T08:14:03Z UpdateTip: new best=1564372355e5d29d24eb208a72fc30cf34d38740e7419b722b8cf4675393d43d height=75 version=0x20000000 log2_work=7.247928 tx=76 date='2025-11-01T08:14:13Z' progress=1.000000 cache=0.3MiB(75txo)
+2025-11-01T08:14:03Z CreateNewBlock(): block weight: 888 txs: 0 fees: 0 sigops 400
+2025-11-01T08:14:03Z [nanoochain_wallet] AddToWallet ea584c79ff6d01459da98a4ba35290b20dc00cfcc751311ae53f83f7221ac077  new Confirmed (block=707098b83331e1c96849f3c74799f4daeb43665b4fcb40b37f55fc1eb9d0b5a5, height=71, index=0)
+2025-11-01T08:14:03Z [nanoochain_wallet] AddToWallet ac41c7770ed8120ed5f3c4307efcca6d3742a4e859d92d1f3286016ec86b3815  new Confirmed (block=4cfbebe05654216f30c5ad5039c43be88fc13ce3e739e68a4d2812ddd1e8d9a7, height=72, index=0)
+2025-11-01T08:14:03Z [nanoochain_wallet] AddToWallet 5f4d9f13dd55c084c4e7afa16314374a138dd8e5d0fe63790d784ea742f1bcc1  new Confirmed (block=1693292db7f70d53245a8bdd1ec50d5143f0f6b8cdef156525aea0410393c7b4, height=73, index=0)
+2025-11-01T08:14:03Z [nanoochain_wallet] AddToWallet 4c360f649162f838d50a1f0b25ca86b5add894a4dd51498ea43c47d86b4b2852  new Confirmed (block=0fcb6f7f8c0bfc20642aabffee9a1ca5b271ecada3fb469e9a16eab3dc54881c, height=74, index=0)
+2025-11-01T08:14:03Z [nanoochain_wallet] AddToWallet 7091709e19b4ae15626e20ff590de8a963149a812b3b8c05d633c2063024d4de  new Confirmed (block=1564372355e5d29d24eb208a72fc30cf34d38740e7419b722b8cf4675393d43d, height=75, index=0)
+2025-11-01T08:14:03Z UpdateTip: new best=0d98c1059bf7bb1e8e2e2b7263045bfcf1b6d17404fb24f1c073c74bd3bf50b7 height=76 version=0x20000000 log2_work=7.266787 tx=77 date='2025-11-01T08:14:13Z' progress=1.000000 cache=0.3MiB(76txo)
+2025-11-01T08:14:03Z CreateNewBlock(): block weight: 888 txs: 0 fees: 0 sigops 400
+2025-11-01T08:14:03Z UpdateTip: new best=57c4ddfa6e6253ed072ac9bcea2f2725389953fea73dffc88eb2fff68b52352d height=77 version=0x20000000 log2_work=7.285402 tx=78 date='2025-11-01T08:14:14Z' progress=1.000000 cache=0.3MiB(77txo)
+2025-11-01T08:14:03Z CreateNewBlock(): block weight: 888 txs: 0 fees: 0 sigops 400
+2025-11-01T08:14:03Z UpdateTip: new best=1b55350dd17617bff514dfaf5d77107bc991b256e3eeb08851702c677f72f024 height=78 version=0x20000000 log2_work=7.303781 tx=79 date='2025-11-01T08:14:14Z' progress=1.000000 cache=0.3MiB(78txo)
+2025-11-01T08:14:03Z CreateNewBlock(): block weight: 888 txs: 0 fees: 0 sigops 400
+2025-11-01T08:14:03Z UpdateTip: new best=380ae52ee33211fad69de42ddadc27729c13b200d18bc8490e32365297eb068e height=79 version=0x20000000 log2_work=7.321928 tx=80 date='2025-11-01T08:14:14Z' progress=1.000000 cache=0.3MiB(79txo)
+2025-11-01T08:14:03Z CreateNewBlock(): block weight: 888 txs: 0 fees: 0 sigops 400
+2025-11-01T08:14:03Z UpdateTip: new best=58daf605a1bed23fd2cce4a8b6ac3775c3c5af74e4b92f25d56067a9d1e3b6f8 height=80 version=0x20000000 log2_work=7.339850 tx=81 date='2025-11-01T08:14:14Z' progress=1.000000 cache=0.3MiB(80txo)
+2025-11-01T08:14:03Z CreateNewBlock(): block weight: 888 txs: 0 fees: 0 sigops 400
+2025-11-01T08:14:03Z [nanoochain_wallet] AddToWallet 2f87afd0aa50c14b7a91e7a09ed6abf9d778a492f2c9f65763f2551496209329  new Confirmed (block=0d98c1059bf7bb1e8e2e2b7263045bfcf1b6d17404fb24f1c073c74bd3bf50b7, height=76, index=0)
+2025-11-01T08:14:03Z [nanoochain_wallet] AddToWallet 644de1f313b5274a45b769086f95162be87013bdf1c3e8618a81bf82477692b9  new Confirmed (block=57c4ddfa6e6253ed072ac9bcea2f2725389953fea73dffc88eb2fff68b52352d, height=77, index=0)
+2025-11-01T08:14:03Z [nanoochain_wallet] AddToWallet 88a5c378c031dd7f918649ccd522287b749801a9b5f29ddfedf468c300739665  new Confirmed (block=1b55350dd17617bff514dfaf5d77107bc991b256e3eeb08851702c677f72f024, height=78, index=0)
+2025-11-01T08:14:03Z [nanoochain_wallet] AddToWallet 0396e5c1d6def92da7e3817960c9d27923f2404299af21f355971668369cf8c1  new Confirmed (block=380ae52ee33211fad69de42ddadc27729c13b200d18bc8490e32365297eb068e, height=79, index=0)
+2025-11-01T08:14:03Z [nanoochain_wallet] AddToWallet b4a42cbb48197558929b3c5fa8ce58cf429d880571ac514338f768f9196241e7  new Confirmed (block=58daf605a1bed23fd2cce4a8b6ac3775c3c5af74e4b92f25d56067a9d1e3b6f8, height=80, index=0)
+2025-11-01T08:14:03Z UpdateTip: new best=2ec792654bfa070c7c2d7058e8a420a7565bbadee2eaddf6becdffdbbabc8bb7 height=81 version=0x20000000 log2_work=7.357552 tx=82 date='2025-11-01T08:14:14Z' progress=1.000000 cache=0.3MiB(81txo)
+2025-11-01T08:14:03Z CreateNewBlock(): block weight: 888 txs: 0 fees: 0 sigops 400
+2025-11-01T08:14:03Z UpdateTip: new best=1712860a3d52b913486c1412c12c399b55f67610e86c5e9687affa2f1a825cf5 height=82 version=0x20000000 log2_work=7.375039 tx=83 date='2025-11-01T08:14:14Z' progress=1.000000 cache=0.3MiB(82txo)
+2025-11-01T08:14:03Z CreateNewBlock(): block weight: 888 txs: 0 fees: 0 sigops 400
+2025-11-01T08:14:03Z UpdateTip: new best=3d59c4a973237fb8ba0cb8fcb96166fa64c68a7da286511838797c63820d0bc7 height=83 version=0x20000000 log2_work=7.392317 tx=84 date='2025-11-01T08:14:15Z' progress=1.000000 cache=0.3MiB(83txo)
+2025-11-01T08:14:03Z CreateNewBlock(): block weight: 888 txs: 0 fees: 0 sigops 400
+2025-11-01T08:14:03Z UpdateTip: new best=3d4eba39235d2b20baeb6caf4a62633b2e32a5bcb359fa56d63d58c26b412507 height=84 version=0x20000000 log2_work=7.409391 tx=85 date='2025-11-01T08:14:15Z' progress=1.000000 cache=0.3MiB(84txo)
+2025-11-01T08:14:03Z CreateNewBlock(): block weight: 888 txs: 0 fees: 0 sigops 400
+2025-11-01T08:14:03Z UpdateTip: new best=7a9dbd7fda7fa4dc8e60e28852f54fca84031d3c2f7d13808f7e2713dffd951c height=85 version=0x20000000 log2_work=7.426265 tx=86 date='2025-11-01T08:14:15Z' progress=1.000000 cache=0.3MiB(85txo)
+2025-11-01T08:14:03Z CreateNewBlock(): block weight: 888 txs: 0 fees: 0 sigops 400
+2025-11-01T08:14:03Z [nanoochain_wallet] AddToWallet 03eb5ab02c08828fa5a4f3fff6aae1421e6bd2358ff8ff8a79643720e2a645df  new Confirmed (block=2ec792654bfa070c7c2d7058e8a420a7565bbadee2eaddf6becdffdbbabc8bb7, height=81, index=0)
+2025-11-01T08:14:03Z [nanoochain_wallet] AddToWallet 7b62d9d19d470382f59bba7772c066695d22704ad4e51fc852f3fef24d2a9942  new Confirmed (block=1712860a3d52b913486c1412c12c399b55f67610e86c5e9687affa2f1a825cf5, height=82, index=0)
+2025-11-01T08:14:03Z [nanoochain_wallet] AddToWallet 580cdc1a93bb75ab827b423ab9aff6bcd4eeda52efb1913b3f244cbc2b9d647f  new Confirmed (block=3d59c4a973237fb8ba0cb8fcb96166fa64c68a7da286511838797c63820d0bc7, height=83, index=0)
+2025-11-01T08:14:03Z [nanoochain_wallet] AddToWallet f9f9be6aac69c60f6ecb7606edcfa04c438a4138b9675c5a06eb7fc233caac8c  new Confirmed (block=3d4eba39235d2b20baeb6caf4a62633b2e32a5bcb359fa56d63d58c26b412507, height=84, index=0)
+2025-11-01T08:14:03Z [nanoochain_wallet] AddToWallet 04b787213b81c02b081aeb9872d5334e9e1313d4ae64e743349a65473249993d  new Confirmed (block=7a9dbd7fda7fa4dc8e60e28852f54fca84031d3c2f7d13808f7e2713dffd951c, height=85, index=0)
+2025-11-01T08:14:03Z UpdateTip: new best=3f5c5787de27a3dc51ceb7deef9d2dd5be6986443382fd4480c73d5f777681b9 height=86 version=0x20000000 log2_work=7.442943 tx=87 date='2025-11-01T08:14:15Z' progress=1.000000 cache=0.3MiB(86txo)
+2025-11-01T08:14:03Z CreateNewBlock(): block weight: 888 txs: 0 fees: 0 sigops 400
+2025-11-01T08:14:03Z UpdateTip: new best=5e30c1e1fad6ada00f1882055509e6a24e413170841fdba3d88780600dffff8c height=87 version=0x20000000 log2_work=7.459432 tx=88 date='2025-11-01T08:14:15Z' progress=1.000000 cache=0.3MiB(87txo)
+2025-11-01T08:14:03Z CreateNewBlock(): block weight: 888 txs: 0 fees: 0 sigops 400
+2025-11-01T08:14:03Z UpdateTip: new best=07e4b4c031483c353b81c54787f76d69f53e29d3c3919cccd55889bf48b83367 height=88 version=0x20000000 log2_work=7.475733 tx=89 date='2025-11-01T08:14:15Z' progress=1.000000 cache=0.3MiB(88txo)
+2025-11-01T08:14:03Z CreateNewBlock(): block weight: 888 txs: 0 fees: 0 sigops 400
+2025-11-01T08:14:03Z UpdateTip: new best=1202bf65d6a124093f6338f02e8ca53b6725bf983468976f21a1dc753deb01ef height=89 version=0x20000000 log2_work=7.491853 tx=90 date='2025-11-01T08:14:16Z' progress=1.000000 cache=0.3MiB(89txo)
+2025-11-01T08:14:03Z CreateNewBlock(): block weight: 888 txs: 0 fees: 0 sigops 400
+2025-11-01T08:14:03Z UpdateTip: new best=526db46341d62657ab3c420799fe4adb21b2a889002ec36015aac61a7e6e31e6 height=90 version=0x20000000 log2_work=7.507795 tx=91 date='2025-11-01T08:14:16Z' progress=1.000000 cache=0.3MiB(90txo)
+2025-11-01T08:14:03Z CreateNewBlock(): block weight: 888 txs: 0 fees: 0 sigops 400
+2025-11-01T08:14:03Z [nanoochain_wallet] AddToWallet 2b69c7037da8a01a964edd0c25530614d02602fb6bc990b9fbc807c95e0205dd  new Confirmed (block=3f5c5787de27a3dc51ceb7deef9d2dd5be6986443382fd4480c73d5f777681b9, height=86, index=0)
+2025-11-01T08:14:03Z [nanoochain_wallet] AddToWallet 58d79681371eb79b7adc2301571cc963643995ff64aa853fcee88214fe894589  new Confirmed (block=5e30c1e1fad6ada00f1882055509e6a24e413170841fdba3d88780600dffff8c, height=87, index=0)
+2025-11-01T08:14:03Z [nanoochain_wallet] AddToWallet c4cd507a5483bc6810c6a112f98219374eb792f473c6f7507ebf2b1c77c10d16  new Confirmed (block=07e4b4c031483c353b81c54787f76d69f53e29d3c3919cccd55889bf48b83367, height=88, index=0)
+2025-11-01T08:14:03Z [nanoochain_wallet] AddToWallet 19639df479e4541483858e3561af906b2f31e41a91d092e39aef84b4489c83d6  new Confirmed (block=1202bf65d6a124093f6338f02e8ca53b6725bf983468976f21a1dc753deb01ef, height=89, index=0)
+2025-11-01T08:14:03Z [nanoochain_wallet] AddToWallet 4cdff485edc933e791d3a894019238ba0792bb539ff1099796ce438a8f62a913  new Confirmed (block=526db46341d62657ab3c420799fe4adb21b2a889002ec36015aac61a7e6e31e6, height=90, index=0)
+2025-11-01T08:14:03Z UpdateTip: new best=141420170db06f2c0cb0948055470e08c31876842bb4af095e850e137790b0ac height=91 version=0x20000000 log2_work=7.523562 tx=92 date='2025-11-01T08:14:16Z' progress=1.000000 cache=0.3MiB(91txo)
+2025-11-01T08:14:03Z CreateNewBlock(): block weight: 888 txs: 0 fees: 0 sigops 400
+2025-11-01T08:14:03Z UpdateTip: new best=7b3cd75dde12979f9573448d1ea6627f8f8bf242a6c3e80a333d05655da41263 height=92 version=0x20000000 log2_work=7.539159 tx=93 date='2025-11-01T08:14:16Z' progress=1.000000 cache=0.3MiB(92txo)
+2025-11-01T08:14:03Z CreateNewBlock(): block weight: 888 txs: 0 fees: 0 sigops 400
+2025-11-01T08:14:03Z UpdateTip: new best=5397a34c048cede11607f0b7c62f18f628f580d054ac53ac0264f184f3c8a44d height=93 version=0x20000000 log2_work=7.554589 tx=94 date='2025-11-01T08:14:16Z' progress=1.000000 cache=0.3MiB(93txo)
+2025-11-01T08:14:03Z CreateNewBlock(): block weight: 888 txs: 0 fees: 0 sigops 400
+2025-11-01T08:14:03Z UpdateTip: new best=74078d42af264162d55666308594753cc774c70dd16470d6047031abe4513cf0 height=94 version=0x20000000 log2_work=7.569856 tx=95 date='2025-11-01T08:14:16Z' progress=1.000000 cache=0.3MiB(94txo)
+2025-11-01T08:14:03Z CreateNewBlock(): block weight: 888 txs: 0 fees: 0 sigops 400
+2025-11-01T08:14:03Z UpdateTip: new best=3bf8059b3522d28405176e2a13bb9b58838b47b30ea7ee0e284b60d968143190 height=95 version=0x20000000 log2_work=7.584963 tx=96 date='2025-11-01T08:14:17Z' progress=1.000000 cache=0.3MiB(95txo)
+2025-11-01T08:14:03Z CreateNewBlock(): block weight: 888 txs: 0 fees: 0 sigops 400
+2025-11-01T08:14:03Z [nanoochain_wallet] AddToWallet 0a5902cbe1f5cd4fa9d2a91e130464ea1f20f6ff33f4c84f0c2fc6b2c830acff  new Confirmed (block=141420170db06f2c0cb0948055470e08c31876842bb4af095e850e137790b0ac, height=91, index=0)
+2025-11-01T08:14:03Z [nanoochain_wallet] AddToWallet 67bc1670b301febea1a305e5d19582355462726aa74db54a0cbfbb4265f7339e  new Confirmed (block=7b3cd75dde12979f9573448d1ea6627f8f8bf242a6c3e80a333d05655da41263, height=92, index=0)
+2025-11-01T08:14:03Z [nanoochain_wallet] AddToWallet 616469e308484c58e39db9da03401546643d1220d5939c20cae3d251cbaee7ed  new Confirmed (block=5397a34c048cede11607f0b7c62f18f628f580d054ac53ac0264f184f3c8a44d, height=93, index=0)
+2025-11-01T08:14:03Z [nanoochain_wallet] AddToWallet dd0d4718bd61d7cb423759fcafa1cda140f1a9a5350878db49630f34fcfbb7e4  new Confirmed (block=74078d42af264162d55666308594753cc774c70dd16470d6047031abe4513cf0, height=94, index=0)
+2025-11-01T08:14:03Z [nanoochain_wallet] AddToWallet a8a29ac1395f7dc24d314066c60879762ad7de0a1b8b8e4f2ce18e32d012ee1c  new Confirmed (block=3bf8059b3522d28405176e2a13bb9b58838b47b30ea7ee0e284b60d968143190, height=95, index=0)
+2025-11-01T08:14:03Z UpdateTip: new best=7bbb2eb044c3451856945e35277b2c2b922e73c0788a22ec01438905715cf01e height=96 version=0x20000000 log2_work=7.599913 tx=97 date='2025-11-01T08:14:17Z' progress=1.000000 cache=0.3MiB(96txo)
+2025-11-01T08:14:03Z CreateNewBlock(): block weight: 888 txs: 0 fees: 0 sigops 400
+2025-11-01T08:14:03Z UpdateTip: new best=34f4d667891dc29fecb0f4f4bd536d50706b0046c3be608c62e3b3e8f6994d15 height=97 version=0x20000000 log2_work=7.614710 tx=98 date='2025-11-01T08:14:17Z' progress=1.000000 cache=0.3MiB(97txo)
+2025-11-01T08:14:03Z CreateNewBlock(): block weight: 888 txs: 0 fees: 0 sigops 400
+2025-11-01T08:14:03Z UpdateTip: new best=42d7c6d22c8fcc477b99549c66a9b0d59b0a106ccc5af3dbe3aae27cbf109ced height=98 version=0x20000000 log2_work=7.629357 tx=99 date='2025-11-01T08:14:17Z' progress=1.000000 cache=0.3MiB(98txo)
+2025-11-01T08:14:03Z CreateNewBlock(): block weight: 888 txs: 0 fees: 0 sigops 400
+2025-11-01T08:14:03Z UpdateTip: new best=0a535d0a4ade1948d78d553ff6bd2f043a41180d3404a34fe5b644f3b8ac8dc7 height=99 version=0x20000000 log2_work=7.643856 tx=100 date='2025-11-01T08:14:17Z' progress=1.000000 cache=0.3MiB(99txo)
+2025-11-01T08:14:03Z CreateNewBlock(): block weight: 888 txs: 0 fees: 0 sigops 400
+2025-11-01T08:14:03Z UpdateTip: new best=0811452d9efb41dc75451b8089c8df0fb6c2b3db690b324a7c3bb52fa5abce59 height=100 version=0x20000000 log2_work=7.658211 tx=101 date='2025-11-01T08:14:17Z' progress=1.000000 cache=0.3MiB(100txo)
+2025-11-01T08:14:03Z CreateNewBlock(): block weight: 888 txs: 0 fees: 0 sigops 400
+2025-11-01T08:14:03Z [nanoochain_wallet] AddToWallet bfd56d2a6b114cae199d12c84ed185a192ded0af3457d4803a3becff2448ea37  new Confirmed (block=7bbb2eb044c3451856945e35277b2c2b922e73c0788a22ec01438905715cf01e, height=96, index=0)
+2025-11-01T08:14:03Z [nanoochain_wallet] AddToWallet 3e7e2cc2a2360593f2471e296bd5af679c454f2b8b26de539108d3047dcc385e  new Confirmed (block=34f4d667891dc29fecb0f4f4bd536d50706b0046c3be608c62e3b3e8f6994d15, height=97, index=0)
+2025-11-01T08:14:03Z [nanoochain_wallet] AddToWallet 85fd513c2b5bface2451d06fca02aaf347853560e314ead598d761546c592b61  new Confirmed (block=42d7c6d22c8fcc477b99549c66a9b0d59b0a106ccc5af3dbe3aae27cbf109ced, height=98, index=0)
+2025-11-01T08:14:03Z [nanoochain_wallet] AddToWallet 7728329b0957c9759b21d41919599b2f9fc46f3033460c5b05011b784541a428  new Confirmed (block=0a535d0a4ade1948d78d553ff6bd2f043a41180d3404a34fe5b644f3b8ac8dc7, height=99, index=0)
+2025-11-01T08:14:03Z [nanoochain_wallet] AddToWallet fb1b0dfba0242b50f6dacd8ee456e90bf7ec1e4d93e31bcdc3059f84bfb225b1  new Confirmed (block=0811452d9efb41dc75451b8089c8df0fb6c2b3db690b324a7c3bb52fa5abce59, height=100, index=0)
+2025-11-01T08:14:03Z UpdateTip: new best=6b551611c2a2eba79afb649d443c0ad524fa83475ab218640b1bb35449243c75 height=101 version=0x20000000 log2_work=7.672425 tx=102 date='2025-11-01T08:14:18Z' progress=1.000000 cache=0.3MiB(101txo)
+2025-11-01T08:14:03Z CreateNewBlock(): block weight: 888 txs: 0 fees: 0 sigops 400
+2025-11-01T08:14:03Z UpdateTip: new best=0855abb1a79f39ab4e2b84e843147e78769a26781dfa95027652590a520456f9 height=102 version=0x20000000 log2_work=7.686501 tx=103 date='2025-11-01T08:14:18Z' progress=1.000000 cache=0.3MiB(102txo)
+2025-11-01T08:14:03Z CreateNewBlock(): block weight: 888 txs: 0 fees: 0 sigops 400
+2025-11-01T08:14:03Z UpdateTip: new best=235eb6fe667e80a193dc6048fdbee0412791fefb35cd3008b676f0a5b25a10f3 height=103 version=0x20000000 log2_work=7.700440 tx=104 date='2025-11-01T08:14:18Z' progress=1.000000 cache=0.3MiB(103txo)
+2025-11-01T08:14:03Z CreateNewBlock(): block weight: 888 txs: 0 fees: 0 sigops 400
+2025-11-01T08:14:03Z UpdateTip: new best=2000a35f3fe6b84364b3b7f051a3c03d3fc9fef7a95e2195268bac8427a11b86 height=104 version=0x20000000 log2_work=7.714246 tx=105 date='2025-11-01T08:14:18Z' progress=1.000000 cache=0.3MiB(104txo)
+2025-11-01T08:14:03Z CreateNewBlock(): block weight: 888 txs: 0 fees: 0 sigops 400
+2025-11-01T08:14:03Z UpdateTip: new best=0b0937e793438b6b4e46df7e1ed228b070b90a500de3984afbb502e59a6d996c height=105 version=0x20000000 log2_work=7.727920 tx=106 date='2025-11-01T08:14:18Z' progress=1.000000 cache=0.3MiB(105txo)
+2025-11-01T08:14:03Z CreateNewBlock(): block weight: 888 txs: 0 fees: 0 sigops 400
+2025-11-01T08:14:03Z [nanoochain_wallet] AddToWallet edddb8aefe6f752d6a9a929971ead429fdfccaa83697c091a70833b13c8f6170  new Confirmed (block=6b551611c2a2eba79afb649d443c0ad524fa83475ab218640b1bb35449243c75, height=101, index=0)
+2025-11-01T08:14:03Z [nanoochain_wallet] AddToWallet bed42f42aee19a857e35a8a47a2cafe47225c1c2c2f58e26ff9c0f25115891a6  new Confirmed (block=0855abb1a79f39ab4e2b84e843147e78769a26781dfa95027652590a520456f9, height=102, index=0)
+2025-11-01T08:14:04Z [nanoochain_wallet] AddToWallet 7fd6849afbcf0cefebfdcb34b597edbbe9edd3baa5522c105f4bbef38d509b9a  new Confirmed (block=235eb6fe667e80a193dc6048fdbee0412791fefb35cd3008b676f0a5b25a10f3, height=103, index=0)
+2025-11-01T08:14:04Z [nanoochain_wallet] AddToWallet f9ba9d930caf1e06669f2d5ebcf393787ccb1a4666e736679663ec05c908412d  new Confirmed (block=2000a35f3fe6b84364b3b7f051a3c03d3fc9fef7a95e2195268bac8427a11b86, height=104, index=0)
+2025-11-01T08:14:04Z [nanoochain_wallet] AddToWallet ebf1e1baa4f59991eb515d43757b3fba72b328ace18e3cbfd8e6f0b728f6eac2  new Confirmed (block=0b0937e793438b6b4e46df7e1ed228b070b90a500de3984afbb502e59a6d996c, height=105, index=0)
+2025-11-01T08:14:04Z UpdateTip: new best=2b1f16871d738558cd0f31d7996493958d7b0cf5dc22a772d21aa45f5487a4e2 height=106 version=0x20000000 log2_work=7.741467 tx=107 date='2025-11-01T08:14:18Z' progress=1.000000 cache=0.3MiB(106txo)
+2025-11-01T08:14:04Z CreateNewBlock(): block weight: 888 txs: 0 fees: 0 sigops 400
+2025-11-01T08:14:04Z UpdateTip: new best=3a95e956c99fa75c184f72ea10578c84f2e1c30bf2dde4590c37d65df911d215 height=107 version=0x20000000 log2_work=7.754888 tx=108 date='2025-11-01T08:14:19Z' progress=1.000000 cache=0.3MiB(107txo)
+2025-11-01T08:14:04Z CreateNewBlock(): block weight: 888 txs: 0 fees: 0 sigops 400
+2025-11-01T08:14:04Z UpdateTip: new best=6d70d8b2f136c59586c777307684db519a13ae8537dff3d2576a8642f659fe61 height=108 version=0x20000000 log2_work=7.768184 tx=109 date='2025-11-01T08:14:19Z' progress=1.000000 cache=0.3MiB(108txo)
+2025-11-01T08:14:04Z CreateNewBlock(): block weight: 888 txs: 0 fees: 0 sigops 400
+2025-11-01T08:14:04Z UpdateTip: new best=638abf1c8b82091a306e0512d8f1f8d6e858f4b403254765cadf773edbfd528a height=109 version=0x20000000 log2_work=7.781360 tx=110 date='2025-11-01T08:14:19Z' progress=1.000000 cache=0.3MiB(109txo)
+2025-11-01T08:14:04Z CreateNewBlock(): block weight: 888 txs: 0 fees: 0 sigops 400
+2025-11-01T08:14:04Z UpdateTip: new best=2f1498904656c3b6be83e9282c9ae1b8f3276e74086bf7959e7d9b86c59defbb height=110 version=0x20000000 log2_work=7.794416 tx=111 date='2025-11-01T08:14:19Z' progress=1.000000 cache=0.3MiB(110txo)
+2025-11-01T08:14:04Z [nanoochain_wallet] AddToWallet 0f2b694d5f32916c14c928d2d94061328b3d4b06829523041c12ea000eed10f9  new Confirmed (block=2b1f16871d738558cd0f31d7996493958d7b0cf5dc22a772d21aa45f5487a4e2, height=106, index=0)
+2025-11-01T08:14:04Z [nanoochain_wallet] AddToWallet f33da5ef117920937f01ae511584974cd9120758f24fa89e6d7e829cf1408629  new Confirmed (block=3a95e956c99fa75c184f72ea10578c84f2e1c30bf2dde4590c37d65df911d215, height=107, index=0)
+2025-11-01T08:14:04Z [nanoochain_wallet] AddToWallet c573dd835c2a01b5ecc24689d0d8d2174f02fb3e96a6693affa5f378c4059292  new Confirmed (block=6d70d8b2f136c59586c777307684db519a13ae8537dff3d2576a8642f659fe61, height=108, index=0)
+2025-11-01T08:14:04Z [nanoochain_wallet] AddToWallet f5206b01a8cf97d894169d04c0f93b884c94f5a82457bb6163647a41b891c0f0  new Confirmed (block=638abf1c8b82091a306e0512d8f1f8d6e858f4b403254765cadf773edbfd528a, height=109, index=0)
+2025-11-01T08:14:04Z [nanoochain_wallet] AddToWallet c13c1bc6fd50761624e092d4cddaf54deda4d59e6916be2580cf5dfe0cd943f3  new Confirmed (block=2f1498904656c3b6be83e9282c9ae1b8f3276e74086bf7959e7d9b86c59defbb, height=110, index=0)
+2025-11-01T08:14:05Z Adding fixed seeds as 60 seconds have passed and addrman is empty for at least one reachable network
+2025-11-01T08:14:05Z Added 0 fixed seeds from reachable networks.
+2025-11-01T08:14:40Z [nanoochain_wallet] Coin Selection: Algorithm:knapsack, Waste Metric Score:99
+2025-11-01T08:14:40Z [nanoochain_wallet] Fee Calculation: Fee:141 Bytes:141 Tgt:0 (requested 0) Reason:"PayTxFee set" Decay 0.00000: Estimation: (-1 - -1) 0.00% 0.0/(0.0 0 mem 0.0 out) Fail: (-1 - -1) 0.00% 0.0/(0.0 0 mem 0.0 out)
+2025-11-01T08:14:40Z [nanoochain_wallet] Coin Selection: Algorithm:knapsack, Waste Metric Score:-5409
+2025-11-01T08:14:40Z [nanoochain_wallet] Fee Calculation: Fee:750 Bytes:750 Tgt:0 (requested 0) Reason:"PayTxFee set" Decay 0.00000: Estimation: (-1 - -1) 0.00% 0.0/(0.0 0 mem 0.0 out) Fail: (-1 - -1) 0.00% 0.0/(0.0 0 mem 0.0 out)
+2025-11-01T08:14:40Z [nanoochain_wallet] Fee non-grouped = 141, grouped = 750, using non-grouped
+2025-11-01T08:14:40Z [nanoochain_wallet] CommitTransaction:
+CTransaction(hash=b41ca1c52d, ver=2, vin.size=1, vout.size=2, nLockTime=110)
+    CTxIn(COutPoint(0d62a2beed, 0), scriptSig=, nSequence=4294967294)
+    CScriptWitness(30440220673393abd7f2a74f29cbb2b449926b1927a016bec166ef55bb39a8468315f86f02203b8aa223d2110eb6327547316e695341c92a293be136b133ddbd9754889809ea01, 03efdcec9815d73971784e4bfdcee86f630dc08636d0f42090d27df82c0df59d14)
+    CTxOut(nValue=10.00000000, scriptPubKey=00149dd86f5c43e3996fe31a0d9c0b)
+    CTxOut(nValue=39.99999859, scriptPubKey=00149f6fd743f907cc87732c9d9631)
+2025-11-01T08:14:40Z [nanoochain_wallet] AddToWallet b41ca1c52d56bfc551927438a53b29beb957d29566dcf8336c69b7af99b97093  newupdate Inactive (abandoned=0)
+2025-11-01T08:14:40Z [nanoochain_wallet] Submitting wtx b41ca1c52d56bfc551927438a53b29beb957d29566dcf8336c69b7af99b97093 to mempool for relay
+2025-11-01T08:14:40Z [nanoochain_wallet] AddToWallet b41ca1c52d56bfc551927438a53b29beb957d29566dcf8336c69b7af99b97093   InMempool
+2025-11-01T08:14:47Z CreateNewBlock(): block weight: 1449 txs: 1 fees: 141 sigops 401
+2025-11-01T08:14:47Z UpdateTip: new best=2e7b948d0e320df8d7914d0c71e2ab469cf3393273ce5cfcf3477565e5fda372 height=111 version=0x20000000 log2_work=7.807355 tx=113 date='2025-11-01T08:14:47Z' progress=1.000000 cache=0.3MiB(113txo)
+2025-11-01T08:14:47Z [nanoochain_wallet] AddToWallet d5c32d5dcd8aec4c5bee9ef51a1039cdd52d09c9658e85593ff347e254319a53  new Confirmed (block=2e7b948d0e320df8d7914d0c71e2ab469cf3393273ce5cfcf3477565e5fda372, height=111, index=0)
+2025-11-01T08:14:47Z [nanoochain_wallet] AddToWallet b41ca1c52d56bfc551927438a53b29beb957d29566dcf8336c69b7af99b97093  update Confirmed (block=2e7b948d0e320df8d7914d0c71e2ab469cf3393273ce5cfcf3477565e5fda372, height=111, index=1)
+2025-11-01T08:15:26Z tor: Thread interrupt
+2025-11-01T08:15:26Z Shutdown: In progress...
+2025-11-01T08:15:26Z torcontrol thread exit
+2025-11-01T08:15:26Z opencon thread exit
+2025-11-01T08:15:26Z addcon thread exit
+2025-11-01T08:15:26Z net thread exit
+2025-11-01T08:15:26Z msghand thread exit
+2025-11-01T08:15:26Z DumpAnchors: Flush 0 outbound block-relay-only peer addresses to anchors.dat started
+2025-11-01T08:15:26Z DumpAnchors: Flush 0 outbound block-relay-only peer addresses to anchors.dat completed (0.00s)
+2025-11-01T08:15:26Z scheduler thread exit
+2025-11-01T08:15:26Z Writing 0 mempool transactions to file...
+2025-11-01T08:15:26Z Writing 0 unbroadcast transactions to file.
+2025-11-01T08:15:26Z Dumped mempool: 0.000s to copy, 0.001s to dump, 27 bytes dumped to file
+2025-11-01T08:15:26Z Flushed fee estimates to fee_estimates.dat.
+2025-11-01T08:15:26Z [nanoochain_wallet] Releasing wallet nanoochain_wallet..
+2025-11-01T08:15:26Z Shutdown: done
+
+
+
+
+
+2025-11-01T09:31:40Z Bitcoin Core version v29.99.0-900bb53905aa-dirty (release build)
+2025-11-01T09:31:40Z Using the 'x86_shani(1way,2way)' SHA256 implementation
+2025-11-01T09:31:40Z Using RdSeed as an additional entropy source
+2025-11-01T09:31:40Z Using RdRand as an additional entropy source
+2025-11-01T09:31:40Z Default data directory /root/.bitcoin
+2025-11-01T09:31:40Z Using data directory /root/nanoochain/nanoochain/data/regtest
+2025-11-01T09:31:40Z Config file: /root/nanoochain/nanoochain/data/bitcoin.conf (not found, skipping)
+2025-11-01T09:31:40Z Setting file arg: wallet = ["nanoochain_wallet"]
+2025-11-01T09:31:40Z Command-line arg: datadir="./data"
+2025-11-01T09:31:40Z Command-line arg: regtest=""
+2025-11-01T09:31:40Z Command-line arg: rpcallowip="127.0.0.1"
+2025-11-01T09:31:40Z Command-line arg: rpcpassword=****
+2025-11-01T09:31:40Z Command-line arg: rpcport="8332"
+2025-11-01T09:31:40Z Command-line arg: rpcuser=****
+2025-11-01T09:31:40Z Command-line arg: server=""
+2025-11-01T09:31:40Z Using at most 125 automatic connections (1048576 file descriptors available)
+2025-11-01T09:31:40Z Warning: relative datadir option './data' specified, which will be interpreted relative to the current working directory '/root/nanoochain/nanoochain'. This is fragile, because if bitcoin is started in the future from a different location, it will be unable to locate the current data files. There could also be data loss if bitcoin is started while in a temporary directory.
+2025-11-01T09:31:40Z scheduler thread start
+2025-11-01T09:31:40Z WARNING: option -rpcallowip was specified without -rpcbind; this doesn't usually make sense
+2025-11-01T09:31:40Z Binding RPC on address ::1 port 8332
+2025-11-01T09:31:40Z Binding RPC on address 127.0.0.1 port 8332
+2025-11-01T09:31:40Z Using rpcuser/rpcpassword authentication.
+2025-11-01T09:31:40Z [warning] The use of rpcuser/rpcpassword is less secure, because credentials are configured in plain text. It is recommended that locally-run instances switch to cookie-based auth, or otherwise to use hashed rpcauth credentials. See share/rpcauth in the source directory for more information.
+2025-11-01T09:31:40Z Starting HTTP server with 16 worker threads
+2025-11-01T09:31:40Z Using wallet directory /root/nanoochain/nanoochain/data/regtest/wallets
+2025-11-01T09:31:40Z init message: Verifying wallet(s)…
+2025-11-01T09:31:40Z [error] Failed to load database path '/root/nanoochain/nanoochain/data/regtest/wallets/nanoochain_wallet'. Data is not in recognized format.
+2025-11-01T09:31:40Z Shutdown: In progress...
+2025-11-01T09:31:40Z scheduler thread exit
+2025-11-01T09:31:40Z Shutdown: done
+
+
+
+
+
+2025-11-01T09:32:13Z Bitcoin Core version v29.99.0-900bb53905aa-dirty (release build)
+2025-11-01T09:32:13Z ParameterInteraction: parameter interaction: -disablewallet -> ignoring -wallet=nanoochain_wallet
+2025-11-01T09:32:13Z Using the 'x86_shani(1way,2way)' SHA256 implementation
+2025-11-01T09:32:13Z Using RdSeed as an additional entropy source
+2025-11-01T09:32:13Z Using RdRand as an additional entropy source
+2025-11-01T09:32:13Z Default data directory /root/.bitcoin
+2025-11-01T09:32:13Z Using data directory /root/nanoochain/nanoochain/data/regtest
+2025-11-01T09:32:13Z Config file: /root/nanoochain/nanoochain/data/bitcoin.conf (not found, skipping)
+2025-11-01T09:32:13Z Setting file arg: wallet = ["nanoochain_wallet"]
+2025-11-01T09:32:13Z Command-line arg: datadir="./data"
+2025-11-01T09:32:13Z Command-line arg: disablewallet=""
+2025-11-01T09:32:13Z Command-line arg: regtest=""
+2025-11-01T09:32:13Z Command-line arg: rpcallowip="127.0.0.1"
+2025-11-01T09:32:13Z Command-line arg: rpcpassword=****
+2025-11-01T09:32:13Z Command-line arg: rpcport="8332"
+2025-11-01T09:32:13Z Command-line arg: rpcuser=****
+2025-11-01T09:32:13Z Command-line arg: server=""
+2025-11-01T09:32:13Z Using at most 125 automatic connections (1048576 file descriptors available)
+2025-11-01T09:32:13Z Warning: relative datadir option './data' specified, which will be interpreted relative to the current working directory '/root/nanoochain/nanoochain'. This is fragile, because if bitcoin is started in the future from a different location, it will be unable to locate the current data files. There could also be data loss if bitcoin is started while in a temporary directory.
+2025-11-01T09:32:13Z Wallet disabled!
+2025-11-01T09:32:13Z scheduler thread start
+2025-11-01T09:32:13Z WARNING: option -rpcallowip was specified without -rpcbind; this doesn't usually make sense
+2025-11-01T09:32:13Z Binding RPC on address ::1 port 8332
+2025-11-01T09:32:13Z Binding RPC on address 127.0.0.1 port 8332
+2025-11-01T09:32:13Z Using rpcuser/rpcpassword authentication.
+2025-11-01T09:32:13Z [warning] The use of rpcuser/rpcpassword is less secure, because credentials are configured in plain text. It is recommended that locally-run instances switch to cookie-based auth, or otherwise to use hashed rpcauth credentials. See share/rpcauth in the source directory for more information.
+2025-11-01T09:32:13Z Starting HTTP server with 16 worker threads
+2025-11-01T09:32:13Z Using /16 prefix for IP bucketing
+2025-11-01T09:32:13Z init message: Loading P2P addresses…
+2025-11-01T09:32:13Z [error] Invalid or corrupt peers.dat (Invalid network magic number). If you believe this is a bug, please report it to https://github.com/bitcoin/bitcoin/issues. As a workaround, you can move the file ("/root/nanoochain/nanoochain/data/regtest/peers.dat") out of the way (rename, move, or delete) to have a new one created on the next start.
+2025-11-01T09:32:13Z Shutdown: In progress...
+2025-11-01T09:32:13Z scheduler thread exit
+2025-11-01T09:32:13Z Shutdown: done

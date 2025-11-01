@@ -81,10 +81,11 @@ MAX_OP_RETURN_RELAY = 100_000
 DEFAULT_MEMPOOL_EXPIRY_HOURS = 336  # hours
 
 MAGIC_BYTES = {
-    "mainnet": b"\xf9\xbe\xb4\xd9",
-    "testnet4": b"\x1c\x16\x3f\x28",
-    "regtest": b"\xfa\xbf\xb5\xda",
-    "signet": b"\x0a\x03\xcf\x40",
+    "mainnet": b"\x6e\x61\x6e\x6f",    # "nano" - Nanoochain mainnet
+    "testnet": b"\x6e\x61\x6e\x74",    # "nant" - Nanoochain testnet  
+    "testnet4": b"\x1c\x16\x3f\x28",   # Keep original for compatibility
+    "regtest": b"\x6e\x61\x6e\x72",    # "nanr" - Nanoochain regtest
+    "signet": b"\x0a\x03\xcf\x40",     # Keep original for compatibility
 }
 
 def sha256(s):

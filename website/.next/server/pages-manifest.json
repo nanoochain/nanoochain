@@ -1,0 +1,11 @@
+{
+  "/_app": "pages/_app.js",
+  "/_error": "pages/_error.js",
+  "/_document": "pages/_document.js",
+  "/": "pages/index.js",
+  "/api/pool": "pages/api/pool.js",
+  "/explorer": "pages/explorer.js",
+  "/api/blockchain": "pages/api/blockchain.js",
+  "/wallet": "pages/wallet.js",
+  "/pool": "pages/pool.js"
+}
