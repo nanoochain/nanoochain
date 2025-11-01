@@ -1,4 +1,4 @@
-# Nanoo.space - Nanoochain Web Interface
+# Nanoochain.com - Nanoochain Web Interface
 
 The official web interface for the Nanoochain cryptocurrency network.
 

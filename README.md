@@ -1,10 +1,10 @@
 Nanoochain Core
 =====================================
 
-https://nanoo.space
+https://nanoochain.com
 
 For an immediately usable, binary version of the Nanoochain Core software, see
-https://nanoo.space/download/.
+https://nanoochain.com/download/.
 
 What is Nanoochain Core?
 ---------------------

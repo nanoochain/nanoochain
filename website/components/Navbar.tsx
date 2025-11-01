@@ -19,7 +19,7 @@ export default function Navbar() {
             <Link href="/">
               <a className="flex items-center space-x-2">
                 <Coins className="h-8 w-8 text-nanoo-500" />
-                <span className="text-xl font-bold text-gradient">Nanoo.space</span>
+                <span className="text-xl font-bold text-gradient">Nanoochain</span>
               </a>
             </Link>
           </div>

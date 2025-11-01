@@ -1,7 +1,7 @@
 {
-  "name": "nanoo-space",
+  "name": "nanoochain-com",
   "version": "1.0.0",
-  "description": "Nanoochain blockchain explorer, wallet, and mining pool",
+  "description": "Nanoochain.com - Official blockchain explorer, wallet, and mining pool",
   "private": true,
   "scripts": {
     "dev": "next dev",

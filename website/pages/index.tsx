@@ -39,7 +39,7 @@ export default function HomePage() {
   return (
     <>
       <Head>
-        <title>Nanoo.space - Nanoochain Network</title>
+        <title>Nanoochain.com - Official Nanoochain Network</title>
         <meta name="description" content="The official web interface for the Nanoochain cryptocurrency network. Explore blocks, manage your wallet, and join our mining pool." />
         <meta name="keywords" content="nanoochain, blockchain, cryptocurrency, mining, wallet, explorer" />
         <meta name="viewport" content="width=device-width, initial-scale=1" />
