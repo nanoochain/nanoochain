@@ -86,10 +86,13 @@ public:
         consensus.signet_blocks = false;
         consensus.signet_challenge.clear();
         consensus.nSubsidyHalvingInterval = 840000; // 4x Bitcoin's interval for more gradual supply
+        // We do not need these with a new blockchain 
+        /**
         consensus.script_flag_exceptions.emplace( // BIP16 exception
             uint256{"00000000000002dc756eebf4f49723ed8d30cc28a5f108eb94b1ba88ac4f9c22"}, SCRIPT_VERIFY_NONE);
         consensus.script_flag_exceptions.emplace( // Taproot exception
             uint256{"0000000000000000000f14c35b2d841e986ab5441de8c585d5ffe55ea1e395ad"}, SCRIPT_VERIFY_P2SH | SCRIPT_VERIFY_WITNESS);
+        **/
         consensus.BIP34Height = 1;
         consensus.BIP34Hash = uint256{};
         consensus.BIP65Height = 1; 
@@ -118,8 +121,8 @@ public:
         consensus.vDeployments[Consensus::DEPLOYMENT_TAPROOT].threshold = 1815; // 90%
         consensus.vDeployments[Consensus::DEPLOYMENT_TAPROOT].period = 2016;
 
-        consensus.nMinimumChainWork = uint256{"0000000000000000000000000000000000000000b1f3b93b65b16d035a82be84"};
-        consensus.defaultAssumeValid = uint256{"00000000000000000001b658dd1120e82e66d2790811f89ede9742ada3ed6d77"}; // 886157
+        consensus.nMinimumChainWork = uint256{"0000000000000000000000000000000000000000000000000000000000100010"};
+        consensus.defaultAssumeValid = uint256{"0000000001cba3ebab0cce9b1f4694814cf06498e6c61d3e08ed6ee71ea5ab88"}; // 0
 
         /**
          * The message start string for Nanoochain network.
@@ -138,7 +141,7 @@ public:
         consensus.hashGenesisBlock = genesis.GetHash();
         // Genesis block successfully mined on January 1, 2025
         // Temporarily commented out to debug hash calculation
-        // assert(consensus.hashGenesisBlock == uint256{"00000090babd4849d083c837ca648e91ebb9f3f708b2210702523dd03f6c1674"});
+        assert(consensus.hashGenesisBlock == uint256{"0000000001cba3ebab0cce9b1f4694814cf06498e6c61d3e08ed6ee71ea5ab88"});
         assert(genesis.hashMerkleRoot == uint256{"34e3b4286db0c12770e9335db24e78ad3dacee9717ff5ee6adf30a9e77de0c52"});
 
         // Nanoochain DNS seed nodes for peer discovery
@@ -160,26 +163,13 @@ public:
         fDefaultConsistencyChecks = false;
         m_is_mockable_chain = false;
 
-        m_assumeutxo_data = {
-            {
-                .height = 840'000,
-                .hash_serialized = AssumeutxoHash{uint256{"a2a5521b1b5ab65f67818e5e8eccabb7171a517f9e2382208f77687310768f96"}},
-                .m_chain_tx_count = 991032194,
-                .blockhash = consteval_ctor(uint256{"0000000000000000000320283a032748cef8227873ff4872689bf23f1cda83a5"}),
-            },
-            {
-                .height = 880'000,
-                .hash_serialized = AssumeutxoHash{uint256{"dbd190983eaf433ef7c15f78a278ae42c00ef52e0fd2a54953782175fbadcea9"}},
-                .m_chain_tx_count = 1145604538,
-                .blockhash = consteval_ctor(uint256{"000000000000000000010b17283c3c400507969a9c2afd1dcf2082ec5cca2880"}),
-            }
-        };
+        m_assumeutxo_data = {};
 
         chainTxData = ChainTxData{
-            // Data from RPC: getchaintxstats 4096 00000000000000000001b658dd1120e82e66d2790811f89ede9742ada3ed6d77
-            .nTime    = 1741017141,
-            .tx_count = 1161875261,
-            .dTxRate  = 4.620728156243148,
+            // Data from RPC: getchaintxstats 0 0000000001cba3ebab0cce9b1f4694814cf06498e6c61d3e08ed6ee71ea5ab88
+            .nTime    = 1735689600,
+            .tx_count = 0,
+            .dTxRate  = 0.00,
         };
     }
 };
